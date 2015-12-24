@@ -1,5 +1,5 @@
 From IntelliJ IDEA create a new gradle project.
-Once project is initialized replace gradle.build content with this template :
+Once project is initialized replace gradle.build content with this template containing all flair properties :
 ```
 buildscript {
 	repositories {
@@ -35,3 +35,7 @@ flair {
 	desktopExcludeResources = "drawable*-ldpi*/**,drawable*-hdpi*/**,drawable*-xxhdpi*/**,drawable*-xxxhdpi*/**"
 }
 ```
+Edit appId property, this will edit air app xml with it and create a scaffold with corresponding directories. Once appId is defined you can run gradle generateProject task from scaffold group. This will create all files and directories you need to start working on your project.
+One last thing you need to edit is local.properties file that has just beed created from scaffold task, you need to specify you Adobe AIR sdk root directory.
+
+If you already set this sdk in your IntelliJ environnement you are good to go and may run/debug android_dev_hdpi_540x960 configuration to check everything is ok.
