@@ -1,1 +1,1 @@
-#Scaffold structure
+#Scaffold Structure
