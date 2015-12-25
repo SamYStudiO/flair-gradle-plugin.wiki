@@ -1,5 +1,3 @@
-#Getting Started
-
 * From IntelliJ IDEA create a new gradle project.
 * Once project is initialized replace gradle.build content with this template containing all flair properties :
 ```
