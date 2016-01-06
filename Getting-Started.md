@@ -1,20 +1,54 @@
 * From IntelliJ IDEA create a new gradle project.
-* Once project is initialized replace gradle.build content with this template containing all flair properties :
-```
-buildscript {
+* Flair plugin can be donwload from gradle, jcenter or maven repositories, once project is initialized replace gradle.build content with one of these to apply flair plugin :
+  * **Gradle** < 2.1
+  ```
+  buildscript {
     repositories {
-        maven {
-            url uri( "http://projects.samystudio.net/repo/" )
-        }
-        mavenCentral( )
+      maven {
+        url "https://plugins.gradle.org/m2/"
+      }
     }
     dependencies {
-        classpath group: "com.flair" , name: "flair" , version: "0.5.2"
+      classpath "gradle.plugin.com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
     }
-}
+  }
 
-apply plugin: "flair"
+  apply plugin: "com.github.samystudio.flair"
+  ```
+  * **Gradle** >= 2.1
+  ```
+  plugins {
+    id "com.github.samystudio.flair" version "0.5.3"
+  }
+  ```
+  * **JCenter**
+  ```
+  buildscript {
+    repositories {
+      jcenter()
+    }
+    dependencies {
+      classpath "com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
+    }
+  }
 
+  apply plugin: "com.github.samystudio.flair"
+  ```
+  * **Maven**
+  ```
+  buildscript {
+    repositories {
+      mavenCentral()
+    }
+    dependencies {
+      classpath "com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
+    }
+  }
+
+  apply plugin: "com.github.samystudio.flair"
+  ```
+* Then you may add flair properties to your build.gradle
+```
 flair {
     moduleName = "app"
 
