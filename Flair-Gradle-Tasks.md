@@ -24,7 +24,7 @@ Copy all resources required for android (from src/main/resources, src/main/asset
 
 * **process resources/processDesktopResources**
 
-Copy all resources required for desktop (from src/main/resources, src/main/assets, src/main/desktop/splashs, src/main/desktop /icons into build dir). 
+Copy all resources required for desktop (from src/main/resources, src/main/assets, src/main/desktop/splashs, src/main/desktop/icons into build dir). 
 
 * **process resources/processIOSResources**
 
