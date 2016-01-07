@@ -10,7 +10,7 @@ Contains all non compiled (as files) external libraries, flair comes out with st
 
 * **libs_swc**
 
-Contains all compiled libraries, flair comes out with [flair-logger](https://github.com/SamYStudiO/flair-logger).
+Contains all compiled libraries, flair comes out with [flair-Logger.swc](https://github.com/SamYStudiO/flair-logger).
 
 * **src/main/actionscript**
 
