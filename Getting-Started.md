@@ -71,7 +71,8 @@ flair {
 ```
 * From flair properties you need to at least edit **appId** property, this will set your app id from all air application descriptor xmls and create your scaffold with corresponding directories. You can learn more about flair properties in [Flair Gradle Properties](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Properties) page.
 * Run gradle **generateProject** task from scaffold group. This will create all files and directories you need to start working on your project.
-* After scaffolding edit newly created file **local.properties** with your Adobe AIR SDK root path.
+* After scaffolding you need to initialized flash module, go to **File** -> **New** -> **Module from Existing sources...** and then browse to your projet flash module name (by default **app**) and select iml file (by default **app.iml**).
+* After module is initialized edit newly created file **local.properties** with your Adobe AIR SDK root path.
 * If you already set this SDK in your IntelliJ environment you are good to go, otherwise you need to add your sdk from **File** -> **Project Structure...**.
 * To check everything is ok you may run a configuration created from scaffolding, you can try for example tu run/debug **android_emulator_dev_540_960_hdpi.xml**, this will launch app in adl emulator.
 * Enjoy!
