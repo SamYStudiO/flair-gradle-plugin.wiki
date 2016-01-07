@@ -42,5 +42,5 @@ Contains all resources files, this works the same as [android](http://developer.
 
 Qualifiers suported : 
   * Language and region (en, en-rGB , fr, fr-rCA, etc...)
-  * smallestWidth (sw<N>dp)
+  * smallestWidth (sw\<N\>dp)
   * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
