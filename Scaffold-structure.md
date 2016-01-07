@@ -8,3 +8,29 @@ Contains all non compiled (as files) external libraries, flair comes out with st
 
 * **libs_swc**
 Contains all compiled libraries, flair comes out with [flair-logger](https://github.com/SamYStudiO/flair-logger).
+
+* **src/main/actionscript**
+Contains your projects classes, you can learn more about classes included at startup in [xxx]() page.
+
+* **src/main/android**, **src/main/desktop**, **src/main/ios**
+Contains all platform specefic files, this includes certificates, icons, splashscreens and app descriptor xml.
+
+* **src/main/assets**
+Contains any files that will be packaged into application but load at runtime.
+
+* **src/main/fonts**
+Contains all font files
+
+* **src/main/generated**
+Contains Fonts and R class, theses classes are auto generated from src/main/fonts and src/main/resources directories.
+
+* **src/main/resources**
+Contains all resources files, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html) but actually only support those resource type: 
+  * drawable
+  * raw
+  * values
+  * xml
+Qualifiers suported : 
+  * Language and region (en, en-rGB , fr, fr-rCA, etc...)
+  * smallestWidth (sw<N>dp)
+  * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
