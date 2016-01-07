@@ -44,7 +44,12 @@ Copy all resources required for iOS production (release) (from src/main/resource
 
 * **scaffold/generateProject**
 
+Generates flash module and all project structure (can only be executed once)
+
 * **scaffold/updateProperties**
+
+Writes all changes in [flair gradle properties](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Properties) into corresponding files
 
 * **versioning/incrementVersion**
 
+Increments appVersion in your build.gradle file (to apply version in air app descriptor xmls you need to execute **scaffold/updateProperties** then.
