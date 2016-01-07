@@ -12,7 +12,9 @@ ___
 
 #####FLAIR ACTIONSCRIPT LIBRARY
 
-#####FLAIR SCAFFOLD (project structure)
+#####SCAFFOLD (project structure)
+
+#####RESOURCE MANAGEMENT
 
 #####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
