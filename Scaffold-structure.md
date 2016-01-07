@@ -44,3 +44,10 @@ Qualifiers suported :
   * Language and region (en, en-rGB , fr, fr-rCA, etc...)
   * smallestWidth (sw\<N\>dp)
   * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
+
+[Values](http://developer.android.com/guide/topics/resources/more-resources.html) supported : 
+  * Bool (<bool name="bool">true</bool>)
+  * Color (<color name="color">#ff0000</color>)
+  * Dimension (<dimen name="dimen">50dp</dimen>)
+  * Integer (<integer name="int">10</integer>)
+  * String (<string name="string">Hello</string>)
