@@ -7,6 +7,10 @@ Flair is a [gradle](http://gradle.org/) plugin that help you build Adobe AIR mob
 * [Flair gradle tasks](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Tasks)
 * [Flair gradle properties](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Properties)
 
+#####FLAIR ACTIONSCRIPT LIBRARY
+
+#####FLAIR SCAFFOLD (project structure)
+
 #####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
 * [Report issue](https://github.com/SamYStudiO/flair-gradle-plugin/issues)
