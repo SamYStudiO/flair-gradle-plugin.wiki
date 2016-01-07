@@ -30,7 +30,7 @@ Contains all font files
 
 * **src/main/generated**
 
-Contains Fonts and R class, theses classes are auto generated from src/main/fonts and src/main/resources directories.
+Contains Fonts and R class, theses classes may be auto generated from src/main/fonts and src/main/resources directories using corresponding [flair gradle tasks](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Tasks).
 
 * **src/main/resources**
 
