@@ -9,7 +9,7 @@
       }
     }
     dependencies {
-      classpath "gradle.plugin.com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
+      classpath "gradle.plugin.com.github.samystudio.flair:flair-gradle-plugin:0.5.3"
     }
   }
 
@@ -28,7 +28,7 @@
       jcenter()
     }
     dependencies {
-      classpath "com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
+      classpath "com.github.samystudio.flair:flair-gradle-plugin:0.5.3"
     }
   }
 
@@ -41,7 +41,7 @@
       mavenCentral()
     }
     dependencies {
-      classpath "com.github.samystudio.flair.:flair-gradle-plugin:0.5.3"
+      classpath "com.github.samystudio.flair:flair-gradle-plugin:0.5.3"
     }
   }
 
