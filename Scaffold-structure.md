@@ -25,6 +25,7 @@ Contains all font files
 Contains Fonts and R class, theses classes are auto generated from src/main/fonts and src/main/resources directories.
 
 * **src/main/resources**
+
 Contains all resources files, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html) but actually only support those resource types : 
   * drawable
   * raw
