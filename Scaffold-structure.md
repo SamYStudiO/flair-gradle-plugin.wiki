@@ -30,7 +30,6 @@ Contains all resources files, this works the same as [android](http://developer.
   * raw
   * values
   * xml
-
 Qualifiers suported : 
   * Language and region (en, en-rGB , fr, fr-rCA, etc...)
   * smallestWidth (sw<N>dp)
