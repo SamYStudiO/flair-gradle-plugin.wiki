@@ -1,1 +1,1 @@
- ![GitHub Logo](scaffold.png)
+ ![scaffold](scaffold.png)
