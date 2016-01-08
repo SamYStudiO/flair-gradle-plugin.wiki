@@ -65,11 +65,11 @@
 
     ```xml
     <resources>
-      <bool name="bool_id">bool_value(true|false)</bool>
+      <bool name="bool_id">true|false</bool>
       <color name="color_id">#ffffff</color>
       <dimen name="dimen_id">50dp</dimen>
       <integer name="integer_id">100</integer>
-      <string name="string_id">string_text</string>
+      <string name="string_id">text</string>
     </resources>
     ```
   Resource types supported are: 
