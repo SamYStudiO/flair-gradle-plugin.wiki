@@ -34,20 +34,43 @@ Contains Fonts and R class, theses classes may be auto generated from src/main/f
 
 * **src/main/resources**
 
-Contains all resources files that will be loaded into memory at startup, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html) but actually only support those resource types : 
-  * drawable
-  * raw
-  * values
-  * xml
+Contains all resources files that will be loaded into memory at startup, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1) but actually only support those resource types : 
+  * drawable : only *.png* and *.jpg* file are suported, no *Nine-Patch* file or *List* file or any other format are suported. To get a drawable from code : 
+
+  ```as3
+  getDrawable( "drawable_filename" );
+ // or event better using R Class to make sure you don't miss typing filename since you'll get auto completion :
+  R.drawable.drawable_filename
+  ```
+  * raw : any file, you'll need to know file type to retrieve it, for example : 
+
+  ```as3
+  // If your file is a sound
+  getSound( "sound_filename" );
+  // or event better using R Class to make sure you don't miss typing filename since you'll get auto completion :
+  R.sound.sound_filename
+
+  // If your file is a json
+  getObject( "json_filename" );
+  // or 
+  R.object.json_filename
+
+  // For any other file type you'll get a raw file as a ByteArray
+  getRaw( "raw_filename" );
+  // or 
+  R.raw.raw_filename 
+  ``` 
+  * values : 
+  * xml :
 
 Qualifiers suported : 
   * [Language and region](http://developer.android.com/guide/topics/resources/providing-resources.html#LocaleQualifier)
-  * [smallestWidth](http://developer.android.com/guide/topics/resources/providing-resources.html#SmallestScreenWidthQualifier)
-  * [Screen density](http://developer.android.com/guide/topics/resources/providing-resources.html#DensityQualifier)
+  * [Smallest Width](http://developer.android.com/guide/topics/resources/providing-resources.html#SmallestScreenWidthQualifier)
+  * [Screen Density](http://developer.android.com/guide/topics/resources/providing-resources.html#DensityQualifier)
 
 [Values](http://developer.android.com/guide/topics/resources/more-resources.html) supported : 
   * [Boolean](http://developer.android.com/guide/topics/resources/more-resources.html#Bool)
-  * [Color] (http://developer.android.com/guide/topics/resources/more-resources.html#Color) #RRGGBB format only
-  * [Dimension] (http://developer.android.com/guide/topics/resources/more-resources.html#Dimension) All units work but *sp*
+  * [Color] (http://developer.android.com/guide/topics/resources/more-resources.html#Color) #RRGGBB format only.
+  * [Dimension] (http://developer.android.com/guide/topics/resources/more-resources.html#Dimension) All units work but *sp*.
   * [Integer] (http://developer.android.com/guide/topics/resources/more-resources.html#Integer)
   * [String] (http://developer.android.com/guide/topics/resources/string-resource.html#String)
