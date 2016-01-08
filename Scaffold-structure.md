@@ -22,7 +22,7 @@ Contains all platform specefic files, this includes certificates, icons, splashs
 
 * **src/main/assets**
 
-Contains any files that will be packaged into application but load at runtime.
+Contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this directory wil not be load into memory at startup in contrary to files in resources directory
 
 * **src/main/fonts**
 
@@ -34,20 +34,20 @@ Contains Fonts and R class, theses classes may be auto generated from src/main/f
 
 * **src/main/resources**
 
-Contains all resources files, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html) but actually only support those resource types : 
+Contains all resources files that will be loaded into memory at startup, this works the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html) but actually only support those resource types : 
   * drawable
   * raw
   * values
   * xml
 
 Qualifiers suported : 
-  * [Language and region](http://developer.android.com/guide/topics/resources/providing-resources.html#LocaleQualifier) (en, en-rGB , fr, fr-rCA, etc...)
-  * [smallestWidth](http://developer.android.com/guide/topics/resources/providing-resources.html#SmallestScreenWidthQualifier) (sw\<N\>dp)
-  * [Screen density](http://developer.android.com/guide/topics/resources/providing-resources.html#DensityQualifier) (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
+  * [Language and region](http://developer.android.com/guide/topics/resources/providing-resources.html#LocaleQualifier)
+  * [smallestWidth](http://developer.android.com/guide/topics/resources/providing-resources.html#SmallestScreenWidthQualifier)
+  * [Screen density](http://developer.android.com/guide/topics/resources/providing-resources.html#DensityQualifier)
 
 [Values](http://developer.android.com/guide/topics/resources/more-resources.html) supported : 
-  * Boolean (\<bool name="bool">true\</bool>)
-  * Color (\<color name="color">#ff0000\</color>)
-  * Dimension (\<dimen name="dimen">50dp\</dimen>)
-  * Integer (\<integer name="int">10\</integer>)
-  * String (\<string name="string">Hello\</string>)|
+  * [Boolean](http://developer.android.com/guide/topics/resources/more-resources.html#Bool)
+  * [Color] (http://developer.android.com/guide/topics/resources/more-resources.html#Color)
+  * [Dimension] (http://developer.android.com/guide/topics/resources/more-resources.html#Dimension)
+  * [Integer] (http://developer.android.com/guide/topics/resources/more-resources.html#Integer)
+  * [String] (http://developer.android.com/guide/topics/resources/string-resource.html#String)
