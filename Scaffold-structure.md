@@ -61,7 +61,7 @@
     // or 
     R.raw.raw_filename 
     ``` 
-  + **values** xml files containing values such as strings, colors, booleans, etc..., for example here is an xml witheach type supported:
+  + **values** xml files containing values such as strings, colors, booleans, etc..., for example here is an xml with each type supported:
 
     ```xml
     <resources>
