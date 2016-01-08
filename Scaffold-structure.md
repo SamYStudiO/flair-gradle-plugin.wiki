@@ -47,7 +47,7 @@ Qualifiers suported :
 
 [Values](http://developer.android.com/guide/topics/resources/more-resources.html) supported : 
   * [Boolean](http://developer.android.com/guide/topics/resources/more-resources.html#Bool)
-  * [Color] (http://developer.android.com/guide/topics/resources/more-resources.html#Color)
-  * [Dimension] (http://developer.android.com/guide/topics/resources/more-resources.html#Dimension)
+  * [Color] (http://developer.android.com/guide/topics/resources/more-resources.html#Color) #RRGGBB format only
+  * [Dimension] (http://developer.android.com/guide/topics/resources/more-resources.html#Dimension) All units work but *sp*
   * [Integer] (http://developer.android.com/guide/topics/resources/more-resources.html#Integer)
   * [String] (http://developer.android.com/guide/topics/resources/string-resource.html#String)
