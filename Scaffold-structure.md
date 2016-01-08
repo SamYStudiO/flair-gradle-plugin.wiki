@@ -1,7 +1,4 @@
-
-|hello|haha|
-|-----|----|
-|![scaffold](scaffold.png)|fg
+![scaffold](scaffold.png)
 
 * **libs_ane**
 
