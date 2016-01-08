@@ -41,12 +41,12 @@ Contains all resources files, this works the same as [android](http://developer.
   * xml
 
 Qualifiers suported : 
-  * Language and region (en, en-rGB , fr, fr-rCA, etc...)
-  * smallestWidth (sw\<N\>dp)
-  * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
+  * [Language and region](http://developer.android.com/guide/topics/resources/providing-resources.html#LocaleQualifier) (en, en-rGB , fr, fr-rCA, etc...)
+  * [smallestWidth](http://developer.android.com/guide/topics/resources/providing-resources.html#SmallestScreenWidthQualifier) (sw\<N\>dp)
+  * [Screen density](http://developer.android.com/guide/topics/resources/providing-resources.html#DensityQualifier) (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi) 
 
 [Values](http://developer.android.com/guide/topics/resources/more-resources.html) supported : 
-  * Bool (\<bool name="bool">true\</bool>)
+  * Boolean (\<bool name="bool">true\</bool>)
   * Color (\<color name="color">#ff0000\</color>)
   * Dimension (\<dimen name="dimen">50dp\</dimen>)
   * Integer (\<integer name="int">10\</integer>)
