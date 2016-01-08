@@ -1,4 +1,7 @@
- ![scaffold](scaffold.png)
+
+|hello|haha|
+|-----|----|
+|![scaffold](scaffold.png)|fg
 
 * **libs_ane**
 
@@ -50,4 +53,4 @@ Qualifiers suported :
   * Color (\<color name="color">#ff0000\</color>)
   * Dimension (\<dimen name="dimen">50dp\</dimen>)
   * Integer (\<integer name="int">10\</integer>)
-  * String (\<string name="string">Hello\</string>)
+  * String (\<string name="string">Hello\</string>)|
