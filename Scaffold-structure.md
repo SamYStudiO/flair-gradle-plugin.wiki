@@ -61,12 +61,15 @@
     // or 
     R.raw.raw_filename 
     ``` 
-  + **values** xml files containing values such as strings, colors, booleans, etc..., for example a strings.xml containing the folowing code:
+  + **values** xml files containing values such as strings, colors, booleans, etc..., for example here is an xml witheach type supported:
 
     ```xml
     <resources>
-      <string name="string_name">text_string</string>
-      <string name="hello_world">Hello World!</string>
+      <bool name="bool_id">bool_value(true|false)</bool>
+      <color name="color_id">#ffffff</color>
+      <dimen name="dimen_id">50dp</dimen>
+      <integer name="integer_id">100</integer>
+      <string name="string_id">string_text</string>
     </resources>
     ```
   Resource types supported are: 
