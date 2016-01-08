@@ -39,7 +39,7 @@ Contains all resources files that will be loaded into memory at startup, this wo
 
   ```as3
   getDrawable( "drawable_filename" );
- // or event better using R Class to make sure you don't miss typing filename since you'll get auto completion :
+  // or event better using R Class to make sure you don't miss typing filename since you'll get auto completion :
   R.drawable.drawable_filename
   ```
   * raw : any file, you'll need to know file type to retrieve it, for example : 
