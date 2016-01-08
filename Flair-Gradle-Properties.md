@@ -22,7 +22,7 @@ flair {
 ```
 
 * **moduleName**
-When generating project (using scaffold task) flair create a new flash module using this property to define module name, once scaffold task has been execute changing this property has no effect.
+When generating project (using scaffold task) flair create a new flash module using this property to define module name.
 
 * **appId**
 This property will set your package structure while scaffolding and set air app descritor id. Once scaffold task has been execute you may only change air app descriptor id, changing this property will not change your package structure.
