@@ -6,7 +6,7 @@ Contains all air native extension, flair comes out with [flair.PhysicalDensity.a
 
 * **libs_as**
 
-Contains all non compiled (as files) external libraries, flair comes out with starling/feathers, [as3-signals](https://github.com/robertpenner/as3-signals), [gestouch](https://github.com/fljot/Gestouch) and flair libraries.
+Contains all non compiled (as files) external libraries, flair comes out with [Starling](https://github.com/Gamua/Starling-Framework), [Feathers](https://github.com/BowlerHatLLC/feathers), [as3-signals](https://github.com/robertpenner/as3-signals), [gestouch](https://github.com/fljot/Gestouch) and flair libraries.
 
 * **libs_swc**
 
