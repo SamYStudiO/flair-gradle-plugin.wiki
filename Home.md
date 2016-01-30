@@ -1,7 +1,12 @@
-Flair is a [gradle](http://gradle.org/) plugin that help you build Adobe AIR mobile/desktop projects with [Starling](https://github.com/Gamua/Starling-Framework) and [Feathers](https://github.com/BowlerHatLLC/feathers) libraries. Flair also comes up with its own actionscript library to manage your app resources, it actually mimics android resources managment.
+Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR projects** (ios, android and desktop). Flair comes up with all tasks you may already use with Ant (compile, install, launch, etc...) but also with all files you need to start working on your projects. Last but not least Flair greatly **improves resource management** using an [Android like](http://developer.android.com/guide/topics/resources/providing-resources.html) approach.
 
-###WARNING
-This plugin is designed to work with [**IntelliJ IDEA**](https://www.jetbrains.com/idea/), it may works with other IDE but some functionalities may be missing, i may consider adding other IDE support (Flash Builder, FDT) if sufficient requests are made for them.
+#####FEATURES :
+* Comes up with latest stable version of **[Starling](https://github.com/Gamua/Starling-Framework)** and **[Feathers](https://github.com/BowlerHatLLC/feathers)** (as actionscript libraries)
+* Almost transparent Flair actionscript library to **manage your resources**
+* Once you're set up you'll be able to compile/test a **template project**
+* **[TexturePacker](https://www.codeandweb.com/texturepacker) plugin** to autogenerate your atlases when compiling
+* **[IntelliJ IDEA](https://www.jetbrains.com/idea/) plugin** to allow using standard run/debug configurations from IDEA
+* And more ([**Flair logger**](https://github.com/SamYStudiO/flair-logger), **asdoc** generation , **R class** auto generated resource class as Android, ...)
 
 ___
 #####INSTALLATION
