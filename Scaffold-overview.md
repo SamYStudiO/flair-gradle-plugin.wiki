@@ -4,7 +4,7 @@ Here is a the structure you should get after Flair plugin is initalized.
 
 **libs_ane**
 
-Contains all AIR native extension, Flair comes out with [flair.PhysicalDensity.ane](https://github.com/SamYStudiO/flair-physical-density-ane).
+Contains all AIR native extensions, Flair comes out with [flair.PhysicalDensity.ane](https://github.com/SamYStudiO/flair-physical-density-ane).
 
 **libs_as**
 
