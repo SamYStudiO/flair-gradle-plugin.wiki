@@ -17,7 +17,7 @@ ___
 * [Flair gradle properties](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Properties)
 
 #####SCAFFOLD (PROJECT STRUCTURE)
-* [Overview](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Scaffold-structure)
+* [Overview](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Scaffold-overview)
 
 #####FLAIR ACTIONSCRIPT LIBRARY (RESOURCE MANAGEMENT)
 
