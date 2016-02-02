@@ -34,7 +34,7 @@ Refresh your gradle script and your project tree to see **local.properties file*
 
 ===
 ####Set your package root name
-Finally you need to set you sources package root, adding these lines to your build.gradle file:
+Finally you need to set your sources package root, adding these lines to your build.gradle file:
 ```
 flair {
   packageName "com.hello.world" // set your package root here
