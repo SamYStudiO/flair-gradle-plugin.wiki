@@ -38,6 +38,6 @@ Contains all common files from all targeted platform.
 
   Contains all resources files that will be loaded into memory at startup, this works pretty much the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
 
-**src/android**, **src/desktop**, **src/ios**
+**src/ios**, **src/android**, **src/desktop** 
 
   Contains all platform specific files, this includes certificates, icons, splashscreens and app descriptor xml, but you may as well add actionscript, assets, fonts, and resources folders as in your main folder, these will only be compiled/packaged with corresponding platform. Note these platform folders are generated only if you have applied the corresponding plugin in your build.gradle file.
