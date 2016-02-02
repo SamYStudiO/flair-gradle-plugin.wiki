@@ -61,7 +61,7 @@ if true a variant directory is automaticlly added under src folder when you add 
 
 ===
 ####App descriptor properties
-Theses properties will be written in your app descriptor files.
+Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group.
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
 * **appIdSuffix** Add a suffix to current app id this may be useful when using different [variants]()
@@ -70,7 +70,7 @@ These properties will be written in their equivalent from app descriptor.
 
 ===
 ####Compile properties
-Properties to configure compilation.
+Properties to configure compilation when using compileXxx tasks from **build** group.
 * **compileMainClass** Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform
 * **compileOption** , **compileOptions** Additionnal options you may want to add to compiler, for example:
 ```
@@ -81,7 +81,7 @@ Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e9
 
 ===
 ####Package properties
-Properties to configure packaging
+Properties to configure packaging when using tasks from **package** group.
 * **packageExcludeResources**
 * **packageTarget** If you don't set package target default will be as following:
   * Ios: *ipa-debug* if debug is true else *ipa-test*
@@ -127,7 +127,7 @@ Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4f
 
 ===
 ####ADL properties
-Properties to configure ADL emulator.
+Properties to configure ADL emulator when using tasks from **launch** group.
 * **adlScreenSize** Adl emulator screen size
 * **adlScreenDpi** Adl emulator screen dpi (undocumented from Adobe documentation)
 * **adlPubId**
