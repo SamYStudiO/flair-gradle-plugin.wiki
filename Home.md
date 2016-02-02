@@ -16,11 +16,15 @@ ___
 * [Flair gradle tasks](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Tasks)
 * [Flair gradle properties](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-Gradle-Properties)
 
-#####FLAIR ACTIONSCRIPT LIBRARY
+#####SCAFFOLD (PROJECT STRUCTURE)
 
-#####SCAFFOLD (project structure)
+#####FLAIR ACTIONSCRIPT LIBRARY (RESOURCE MANAGEMENT)
 
-#####RESOURCE MANAGEMENT
+#####WORKING WITH VARIANTS
+
+#####TEXTUREPACKER PLUGIN
+
+#####IDEA PLUGIN
 
 #####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
