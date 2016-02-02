@@ -1,30 +1,64 @@
-Here are all flair gradle properties : 
+####Flair properties overview with their default value: 
 ```
 flair {
-    moduleName = "app"
+	moduleName "app"
+	packageName ""
+	autoGenerateVariantDirectories true
 
-    appId = "hello.world" //required
-    appName = "" // if empty project name is used
-    appVersion = "0.0.0"
-    appFullScreen = true
-    appAspectRatio = "any" // any,portrait,landscape
-    appAutoOrient = true
-    appDepthAndStencil = false // true if starling masks are required
+	debug false
+	generateAtfTexturesFromDrawables false
 
-    defaultLocale = "en"
+	appId "${ packageName }"
+	appIdSuffix ""
+	appName project.name
+	appNameSuffix ""
+	appFileName "${ appName }${ appNameSuffix }"
+	appVersion "1.0.0"
+	appFullScreen true
+	appAspectRatio "any"
+	appAutoOrient true
+	appDepthAndStencil false
+	appDefaultSupportedLanguages "en"
 
-    generateATFTexturesFromAtlases = true
+	compileMainClass //default is target platform dependent
+	compileOption ""
 
-    iosExcludeResources = "drawable*-ldpi*/**,drawable*-mdpi*/**,drawable*-hdpi*/**,drawable*-xxxhdpi*/**"
-    androidExcludeResources = "drawable*-ldpi*/**,drawable*-xxxhdpi*/**"
-    desktopExcludeResources = "drawable*-ldpi*/**,drawable*-hdpi*/**,drawable*-xxhdpi*/**,drawable*-xxxhdpi*/**"
+	packageTarget null
+	packageX86 false
+	packageExcludeResources //default is target platform dependent
+	packageConnect null
+	packageListen null //7936 if debug is true
+	packageSampler false
+	packageHideAneLibSymbols false
+	packagePlatformSdk null
+
+	signingAlias null
+	signingKeyPass null
+	signingProviderName null
+	signingTsa null
+	signingStoreType "pkcs12"
+	signingKeyStore //default is target platform dependent
+	signingProvisioningProfile //default is package target dependent
+	signingStorePass //default is target platform dependent
+
+	adlScreenSize "540x920:540x960"
+	adlScreenDpi 240
+	adlPubId null
+	adlNoDebug false
+	adlAtLogin false
+	adlParameter ""
 }
 ```
-
+####Global properties
 * **moduleName**
-When generating project (using scaffold task) flair create a new flash module using this property to define module name.
+Name of the root directory containing all project files
+* **packageName**
+Name of the root package containing as files (for example com.hello.world)
+* **autoGenerateVariantDirectories**
+if true variant directory is automaticlly added under src folder when you add a new [variant]()
 
-* **appId**
+####App descriptor properties
+* **appId**, **
 This property will set your package structure while scaffolding and set air app descritor id. Once scaffold task has been execute you may only change air app descriptor id, changing this property will not change your package structure.
 
 * **appName**, **appFullScreen** , **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
