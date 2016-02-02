@@ -30,7 +30,7 @@ Contains all common files from all targeted platform.
 
 * **src/main/generated**
 
-  Contains Fonts and R classes, theses classes are auto generated from your src/**/fonts and src/**/resources directories).
+  Contains Fonts and R classes, theses classes are auto generated from your src/xxx/fonts and src/xxx/resources directories).
 
 * **src/main/resources**
 
