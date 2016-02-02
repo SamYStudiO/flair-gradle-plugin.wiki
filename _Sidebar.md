@@ -1,1 +1,0 @@
-![scaffold](scaffold.png)
