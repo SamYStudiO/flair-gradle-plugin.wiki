@@ -24,11 +24,11 @@ Contains all common files from all targeted platform.
 
 * **src/main/assets**
 
-  Contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this directory wil not be load into memory at startup in contrary to files in resources directory
+  Contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this directory wil not be load into memory at startup in contrary to files in resources directory.
 
 * **src/main/fonts**
 
-  Contains all font files
+  Contains all font files.
 
 * **src/main/generated**
 
