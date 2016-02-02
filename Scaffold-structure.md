@@ -38,4 +38,6 @@ Contains all common files from all targeted platform.
 
 **src/android**, **src/desktop**, **src/ios**
 
-  Contains all platform specific files, this includes certificates, icons, splashscreens and app descriptor xml, but you may as well add actionscript, assets and resources folders as in your main folder, these will only be compiled/packaged with corresponding platform. Note these platform folders are generated only if you have applied the corresponding plugin in your build.gradle file.
+  Contains all platform specific files, this includes certificates, icons, splashscreens and app descriptor xml, but you may as well add actionscript, assets, fonts, and resources folders as in your main folder, these will only be compiled/packaged with corresponding platform. 
+
+  Note these platform folders are generated only if you have applied the corresponding plugin in your build.gradle file.
