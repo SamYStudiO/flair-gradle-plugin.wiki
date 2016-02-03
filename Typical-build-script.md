@@ -1,5 +1,22 @@
-Here is a typical build.gradle file you may want to copy/paste to get started
+Here is a typical build.gradle file you may want to copy/paste to get started.
+To make it works you'll need to uncomment at least one platform support and edit packageName and appId properties.
 ```
+buildscript {
+    repositories {
+        jcenter( )
+    }
+
+    dependencies {
+        classpath "com.github.samystudio.flair:flair-gradle-plugin:0.6.0"
+    }
+}
+
+//apply plugin: "flair.ios" // uncomment to add iOS support
+//apply plugin: "flair.android" // uncomment to add Android support
+//apply plugin: "flair.desktop" // uncomment to add Desktop support
+//apply plugin: "flair.texturepacker" // uncomment to add TexturePacker support
+//apply plugin: "flair.idea" // uncomment to add IDEA support
+
 flair {
   packageName "" // set your package name here (for example com.hello.world)
 	
@@ -23,14 +40,14 @@ flair {
     }
   }
   
-  // only if you are targeting ios
-  ios {
+  // uncomment if you are targeting iOS
+  /*ios {
     buildType {
     
       release {
         packageTarget "ipa-app-store" // this is required since default is ipa-test when debug is false
       }
     }
-  }
+  }*/
 }
 ```
