@@ -1,4 +1,4 @@
-####Link plugin
+#### Link plugin
 First things first, you need to **create a new gradle project**, once project is created you have to **edit your build.gradle file** to apply Flair plugin. Plugin can be donwloaded from jcenter or maven repositories:
 ```
 buildscript {
@@ -12,7 +12,7 @@ buildscript {
 }
 ```
 ===
-####Apply plugin
+#### Apply plugin
 Then you may applied plugin depending on your needs:
 ```
 apply plugin: "flair.ios" // only if your project need to target ios devides
@@ -29,11 +29,11 @@ apply plugin: "flair.all" // ios + android + desktop
 Note using **flair.all** adds all platform plugins, you still have to add [TexturePacker](TexturePacker-plugin) and [IDEA](IDEA-plugin) plugins if you need them.
 
 ===
-####Add your SDK
+#### Add your SDK
 Refresh your gradle script and your project tree to see **local.properties file** added to your project root, then edit it with a **valid AIR SDK path** (FLEX SDK is ok if you've merged a AIR SDK with it but only AIR SDK is required). Note if you are using a cvs you should exclude local.properties file since it contains informations from your environment.
 
 ===
-####Set your package root name
+#### Set your package root name
 Finally you need to set your sources package root, adding these lines to your build.gradle file:
 ```
 flair {
@@ -59,13 +59,13 @@ flair {
 }
 ```
 ===
-####Flair is now initialized
+#### Flair is now initialized
 *Refresh build script and project tree if needed*
 
 You should see a new folder (app) from your project tree with all files to get started with your project.
 
 ___
-######IntelliJ users
+###### IntelliJ users
 If you added IDEA plugin and your app folder is not linked to a flash project (F symbol on your app folder), go to File>New>Module from Existing Sources...> and browse to your app folder, then select app.iml file.
 
 ___

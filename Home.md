@@ -1,6 +1,6 @@
 Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR projects** (ios, android and desktop). Flair comes up with all tasks you may already use with Ant (compile, install, launch, etc...) but also with all files you need to start working on your projects. Last but not least Flair greatly **improves resource management** using an [Android like](http://developer.android.com/guide/topics/resources/providing-resources.html) approach.
 
-#####FEATURES :
+##### FEATURES :
 
 * Comes up with latest stable version of **[Starling](https://github.com/Gamua/Starling-Framework)** and **[Feathers](https://github.com/BowlerHatLLC/feathers)** (as actionscript libraries).
 * Almost transparent Flair actionscript library to **manage your resources**.
@@ -10,40 +10,40 @@ Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR p
 * And more ([**Flair logger**](https://github.com/SamYStudiO/flair-logger), **asdoc** generation , **R class** auto generated resource class as Android, ...).
 
 ___
-#####INSTALLATION
+##### INSTALLATION
 
 * [Getting Started](Getting-started)
 * [Typical build.gradle](Typical-build-script)
 
-#####GRADLE
+##### GRADLE
 
 * [Tasks](Gradle-tasks)
 * [Properties](Gradle-properties)
 * [Dependencies](Gradle-dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
 
-#####SCAFFOLD (PROJECT STRUCTURE)
+##### SCAFFOLD (PROJECT STRUCTURE)
 
 * [Overview](Scaffold-overview)
 * [Project template](Scaffold-template)
 
-#####RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
+##### RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
 
 * [Overview]()
 * [AResourceScreen, AResourcePanelScreen, AResourceScrollScreen]()
 * [Utils from Flair library]()
 
-#####WORKING WITH VARIANTS
+##### WORKING WITH VARIANTS
 
 * [Platform variants]()
 * [Product flavor variants]()
 * [Build type variants]()
 
-#####ADDITIONAL PLUGINS
+##### ADDITIONAL PLUGINS
 
 * [TexturePacker plugin]()
 * [IDEA plugin]()
 
-#####SUPPORT
+##### SUPPORT
 
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
 * [Report issue](https://github.com/SamYStudiO/flair-gradle-plugin/issues)
