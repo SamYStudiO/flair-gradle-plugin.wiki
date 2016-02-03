@@ -79,4 +79,4 @@ flair {
 This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you choosed.
 
 ===
-From here you may learn more about [generated structure](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Scaffold-overview).
+From here you may learn more about [generated structure](Scaffold-overview).
