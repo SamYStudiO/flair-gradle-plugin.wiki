@@ -67,6 +67,7 @@ You should see a new folder (app) from your project tree with all files to get s
 ___
 ######IntelliJ users
 If you added IDEA plugin and your app folder is not linked to a flash project (F symbol on your app folder), go to File>New>Module from Existing Sources...> and browse to your app folder, then select app.iml file.
+
 ___
 
 Note you may change your root app folder name using following flair property:
