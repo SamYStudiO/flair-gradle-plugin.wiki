@@ -29,23 +29,32 @@ flair {
   appDepthAndStencil false // true if Starling masks are used
   appDefaultSupportedLanguages "en"
   
-  buildType {
-  
+  buildTypes {
     debug {
       debug true
     }
-    
     release {
-    
+      
     }
   }
   
   // uncomment if you are targeting iOS
   /*ios {
-    buildType {
-    
+    buildTypes {
       release {
         packageTarget "ipa-app-store" // this is required since default is ipa-test when debug is false
+      }
+    }
+  }*/
+  
+  // uncomment if you are targeting armv7 and x86 platform from android
+  /*android {
+     productFlavors {
+      armv7 {
+        
+      }
+      x86 {
+        packageX86 true
       }
     }
   }*/
