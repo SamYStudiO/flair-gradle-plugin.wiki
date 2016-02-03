@@ -122,13 +122,14 @@ List all connect devices from the xxx platform.
 
 * **asdoc**
 
-Generate asdoc from your sources class into asdoc folder from your build folder.
+Generate asdoc from your sources class into asdoc folder in your build folder.
 
 ===
 ###Texturepacker tasks
 ![texturepacker_tasks](images/texturepacker_tasks.png)
 
-These tasks are available only if you have applied [TexturePacker plugin]()
+These tasks are available only if you have applied [TexturePacker plugin]().
+In most cases you won't execute these tasks manually since they are dependencies from other tasks
 
 * **publishAtlasesXxx**
 
