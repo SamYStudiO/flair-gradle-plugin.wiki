@@ -26,7 +26,7 @@ You may aslo use these **shortcuts**:
 apply plugin: "flair.mobile" // ios + android
 apply plugin: "flair.all" // ios + android + desktop
 ```
-Note using **flair.all** adds all platform plugins, you still have to add [TexturePacker](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/TexturePacker-plugin) and [IDEA](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/IDEA-plugin) plugins if you need them.
+Note using **flair.all** adds all platform plugins, you still have to add [TexturePacker](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/texture_packer_plugin) and [IDEA](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/idea_plugin) plugins if you need them.
 
 ===
 ####Add your SDK
@@ -79,4 +79,4 @@ flair {
 This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you choosed.
 
 ===
-From here you may learn more about [generated structure](Scaffold-overview).
+From here you may learn more about [generated structure](scaffold_overview).
