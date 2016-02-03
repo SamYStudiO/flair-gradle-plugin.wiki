@@ -12,7 +12,7 @@ Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR p
 ___
 #####INSTALLATION
 
-* [Getting Started](Getting-started)
+* [Getting Started](Getting-started.md)
 * [Typical build.gradle](Typical-build-script)
 
 #####GRADLE
