@@ -10,17 +10,17 @@ Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR p
 
 ___
 #####INSTALLATION
-* [Getting Started](getting_started)
-* [Typical build.gradle](typical_build_script)
+* [Getting Started](Getting-started)
+* [Typical build.gradle](Typical-build-script)
 
 #####GRADLE
-* [Tasks](gradle_tasks)
-* [Properties](gradle_properties)
-* [Dependencies](gradle_dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
+* [Tasks](Gradle-tasks)
+* [Properties](Gradle-properties)
+* [Dependencies](Gradle-dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
 
 #####SCAFFOLD (PROJECT STRUCTURE)
-* [Overview](scaffold_overview)
-* [Project template](scaffold_template)
+* [Overview](Scaffold-overview)
+* [Project template](Scaffold-template)
 
 #####RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
 * [Overview]()
