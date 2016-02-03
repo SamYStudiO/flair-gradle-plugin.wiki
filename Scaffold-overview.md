@@ -3,19 +3,15 @@ Here is a the structure you should get after Flair plugin is initalized.
 ![scaffold](images/scaffold.png)
 
 **libs_ane**
-
 Contains all AIR native extensions, Flair comes out with [flair.PhysicalDensity.ane](https://github.com/SamYStudiO/flair-physical-density-ane).
 
 **libs_as**
-
 Contains all non compiled (as files) external libraries, Flair comes out with [Starling](https://github.com/Gamua/Starling-Framework), [Feathers](https://github.com/BowlerHatLLC/feathers), [as3-signals](https://github.com/robertpenner/as3-signals), [gestouch](https://github.com/fljot/Gestouch) and [Flair](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-actionscript-libary) libraries.
 
 **libs_swc**
-
 Contains all compiled libraries, Flair comes out with [flair-Logger.swc](https://github.com/SamYStudiO/flair-logger).
 
 **src/main**
-
 Contains all common files from all targeted platform.
 
 * **src/main/actionscript**
