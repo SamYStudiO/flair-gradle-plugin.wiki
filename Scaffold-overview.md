@@ -1,6 +1,6 @@
 Here is a the structure you should get after Flair plugin is initalized.
 
-![scaffold](scaffold.png)
+![scaffold](images/scaffold.png)
 
 **libs_ane**
 

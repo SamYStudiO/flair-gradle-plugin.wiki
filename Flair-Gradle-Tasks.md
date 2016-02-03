@@ -2,7 +2,7 @@ Here is a listing from all Flair gradle tasks. Note tasks may depend on each oth
 Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example build/ios, build/ios_debug, build/ios_release, etc... 
 
 ###Other tasks
-![other_tasks](other_tasks.png)
+![other_tasks](images/other_tasks.png)
 
 Tasks listed under other group should not be execute manually, theses tasks are dependencies from other tasks.
 
@@ -44,7 +44,7 @@ Merge splash screens from xxx platform/variant into corresponding platform/varia
 
 ===
 ###Build tasks
-![build_tasks](build_tasks.png)
+![build_tasks](images/build_tasks.png)
 
 * **assembleXxx**
 
@@ -64,7 +64,7 @@ Delete your build folder.
 
 ===
 ###Package tasks
-![package_tasks](package_tasks.png)
+![package_tasks](images/package_tasks.png)
 
 * **packageXxx**
 
@@ -72,7 +72,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 
 ===
 ###Install tasks
-![install_tasks](install_tasks.png)
+![install_tasks](images/install_tasks.png)
 
 * **installXxx**
 
@@ -80,7 +80,7 @@ Install your packaged application from xxx platform/variant to the first connect
 
 ===
 ###Uninstall tasks
-![uninstall_tasks](uninstall_tasks.png)
+![uninstall_tasks](images/uninstall_tasks.png)
 
 * **uninstallXxx**
 
@@ -88,7 +88,7 @@ Uninstall your xxx platform/variant from the first connected device.
 
 ===
 ###Launch tasks
-![launch_tasks](launch_tasks.png)
+![launch_tasks](images/launch_tasks.png)
 
 * **launchAdlXxx**
 
@@ -98,7 +98,7 @@ If your are launching a debug version and want to debug it you need to run a rem
 ___
 ######IntelliJ users
 To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
-![remote_debugger](remote_debugger.png)
+![remote_debugger](images/remote_debugger.png)
 Each time you want to debug your application using launchAdlXxx task, run this remote debugger configuration first.
 Note using [IDEA plugin]() will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
 
@@ -110,7 +110,7 @@ Launch your xxx platform/variant to the first connected device. This task depend
 
 ===
 ###Devices tasks
-![devices_tasks](devices_tasks.png)
+![devices_tasks](images/devices_tasks.png)
 
 * **listDevicesXxx**
 
@@ -118,7 +118,7 @@ List all connect devices from the xxx platform.
 
 ===
 ###Documentation task
-![documentation_tasks](documentation_tasks.png)
+![documentation_tasks](images/documentation_tasks.png)
 
 * **asdoc**
 
@@ -126,7 +126,7 @@ Generate asdoc from your sources class into asdoc folder from your build folder.
 
 ===
 ###Texturepacker tasks
-![texturepacker_tasks](texturepacker_tasks.png)
+![texturepacker_tasks](images/texturepacker_tasks.png)
 
 These tasks are available only if you have applied [TexturePacker plugin]()
 
