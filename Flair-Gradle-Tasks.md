@@ -1,3 +1,6 @@
+Here is a listing from all Flair gradle tasks. Note tasks may depend on each other and "incremental task" is on, this means tasks will be executed only if required.
+Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example build/ios, build/ios_debug, build/ios_release, etc... 
+
 ###Other tasks
 ![other_tasks](other_tasks.png)
 
@@ -45,15 +48,15 @@ Merge splash screens from xxx platform/variant into corresponding platform/varia
 
 * **assembleXxx**
 
-Merge all resources from the xxx platform/variant into your build folder. A sub folder is created for each platform/variant into your build folder, for example ios, ios_debug, ios_release, etc... This tasks depends on all processXxx tasks.
+Merge all resources from the xxx platform/variant in your build folder. This tasks depends on all processXxx tasks.
 
 * **assemble**
 
-Merge all resources from all platforms/variants into your build folder, each platform/variant got their own sub folder. This task depends on all assembleXxx tasks.
+Merge all resources from all platforms/variants in your build folder, each platform/variant got their own sub folder. This task depends on all assembleXxx tasks.
 
 * **compileXxx**
 
-Compile swf into the corresponding platform/variant folder into your build folder. This task depends on processClassesXxx, processAsLibrariesXxx and processLibrariesXxx.
+Compile swf into the corresponding platform/variant folder in your build folder. This task depends on processClassesXxx, processAsLibrariesXxx and processLibrariesXxx.
 
 * **clean**
 
@@ -73,7 +76,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 
 * **installXxx**
 
-Install your packaged application from xxx platform/variant to the first connect device. This task depends on packageXxx.
+Install your packaged application from xxx platform/variant to the first connected device. This task depends on packageXxx.
 
 ===
 ###Uninstall tasks
@@ -81,7 +84,7 @@ Install your packaged application from xxx platform/variant to the first connect
 
 * **uninstallXxx**
 
-Uninstall your xxx platform/variant from the first connect device.
+Uninstall your xxx platform/variant from the first connected device.
 
 ===
 ###Launch tasks
@@ -90,10 +93,20 @@ Uninstall your xxx platform/variant from the first connect device.
 * **launchAdlXxx**
 
 Launch your xxx platform/variant using ADL emulator. This task depends on compileXxx ,processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
+If your are launching a debug version and want to debug it you need to run a remote debugger first.
+
+___
+######IntelliJ users
+To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
+![remote_debugger](remote_debugger.png)
+Each time you want to debug your application using launchAdlXxx task, run this remote debugger configuration first.
+Note using [IDEA plugin]() will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
+
+___
 
 * **launchDeviceXxx**
 
-Launch your xxx platform/variant from the first connect device. This task depends on installXxx.
+Launch your xxx platform/variant to the first connected device. This task depends on installXxx.
 
 ===
 ###Devices tasks
@@ -101,7 +114,7 @@ Launch your xxx platform/variant from the first connect device. This task depend
 
 * **listDevicesXxx**
 
-List all connect devices from the xxx platform
+List all connect devices from the xxx platform.
 
 ===
 ###Documentation task
@@ -109,15 +122,15 @@ List all connect devices from the xxx platform
 
 * **asdoc**
 
-Generate asdoc from your sources class into asdoc folder from your build folder
+Generate asdoc from your sources class into asdoc folder from your build folder.
 
 ===
 ###Texturepacker tasks
 ![texturepacker_tasks](texturepacker_tasks.png)
 
-Theses tasks are available only if you have applied [TexturePacker plugin]()
+These tasks are available only if you have applied [TexturePacker plugin]()
 
 * **publishAtlasesXxx**
 
-Generate atlases from your tps files 
+Generate atlases from your tps files.
 
