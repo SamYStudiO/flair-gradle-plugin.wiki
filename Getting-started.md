@@ -26,7 +26,7 @@ You may aslo use these **shortcuts**:
 apply plugin: "flair.mobile" // ios + android
 apply plugin: "flair.all" // ios + android + desktop
 ```
-Note using **flair.all** adds all platform plugins, you still have to add [TexturePacker](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/TexturePacker-plugin) and [IDEA](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/IDEA-plugin) plugins if you need them.
+Note using **flair.all** adds all platform plugins, you still have to add [TexturePacker](TexturePacker-plugin) and [IDEA](IDEA-plugin) plugins if you need them.
 
 ===
 ####Add your SDK
