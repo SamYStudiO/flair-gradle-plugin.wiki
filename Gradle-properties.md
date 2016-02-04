@@ -1,4 +1,4 @@
-#### Flair properties overview with their default value: 
+####Flair properties overview with their default value: 
 ```
 flair {
   moduleName "app"
@@ -50,7 +50,7 @@ flair {
 }
 ```
 ===
-#### Flair properties
+####Flair properties
 Properties used to configure Flair.
 
 * **moduleName**
@@ -58,10 +58,10 @@ Name of the root directory containing all project files
 * **packageName**
 Name of the root package containing actionscript files (for example com.hello.world)
 * **autoGenerateVariantDirectories**
-if true a variant directory is automaticlly added under src folder when you add a new [variant]()
+if true a variant directory is automatically added under src folder when you add a new [variant]()
 
 ===
-#### App descriptor properties
+####App descriptor properties
 Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group.
 
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
@@ -71,11 +71,11 @@ These properties will be written in their equivalent from app descriptor.
 * **appDefaultSupportedLanguages** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources
 
 ===
-#### Compile properties
+####Compile properties
 Properties to configure compilation when using compileXxx tasks from **build** group.
 
 * **compileMainClass** Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform
-* **compileOption** , **compileOptions** Additionnal options you may want to add to compiler, for example:
+* **compileOption** , **compileOptions** Additional options you may want to add to compiler, for example:
 ```
 compileOption "-swf-version=30"
 compileOptions "-swf-version=30" , "-define+=CONFIG::HELLO,world"
@@ -83,7 +83,7 @@ compileOptions "-swf-version=30" , "-define+=CONFIG::HELLO,world"
 Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7a92.html) for compiler options.
 
 ===
-#### Package properties
+####Package properties
 Properties to configure packaging when using tasks from **package** group.
 
 * **packageExcludeResources**
@@ -101,7 +101,7 @@ Properties to configure packaging when using tasks from **package** group.
 Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WS901d38e593cd1bac1e63e3d128cdca935b-8000.html) for packaging options.
 
 ===
-#### Signing properties
+####Signing properties
 Properties to configure signing when packaging.
 
 * **signingProvisioningProfile** default values are set as following:
@@ -131,7 +131,7 @@ Properties to configure signing when packaging.
 Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) for signing options.
 
 ===
-#### ADL properties
+####ADL properties
 Properties to configure ADL emulator when using tasks from **launch** group.
 
 * **adlScreenSize** Adl emulator screen size

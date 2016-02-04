@@ -1,1 +1,18 @@
-TODO
+If you are using [IntelliJ IDEA](https://www.jetbrains.com/idea/) you should add IDEA plugin to you build.gralde file.
+```
+...
+apply plugin: "flair.idea"
+...
+```
+This will automatically configure you workspace and add run/debug configurations for each platform/variant you may use. Here is a listing of what IDEA plugin does for you :
+
+* create and/or configure iml file.
+* create and/or configure .idea/modules.xml.
+* add run/debug configurations.
+
+___
+######WARNING
+When running run/debug configurations you may got a alert with missing app descriptor file, unfortunately idea can't run a run/debug configuration if this file is missing even though run/debug configuration is configured to create it with some dependencies ("before launch" tasks).
+So you may need to run build/assemble task manually if your build folder does not contain the process resources for variant you want to run. This will be needed each time you delete your build folder.
+
+___

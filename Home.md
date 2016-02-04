@@ -1,50 +1,41 @@
 Flair is a [gradle](http://gradle.org/) plugin that help you build **Adobe AIR projects** (ios, android and desktop). Flair comes up with all tasks you may already use with Ant (compile, install, launch, etc...) but also with all files you need to start working on your projects. Last but not least Flair greatly **improves resource management** using an [Android like](http://developer.android.com/guide/topics/resources/providing-resources.html) approach.
 
-##### FEATURES :
-
+#####FEATURES :
 * Comes up with latest stable version of **[Starling](https://github.com/Gamua/Starling-Framework)** and **[Feathers](https://github.com/BowlerHatLLC/feathers)** (as actionscript libraries).
 * Almost transparent Flair actionscript library to **manage your resources**.
 * Once you're set up you'll be able to compile/test a **template project**.
-* **[TexturePacker](https://www.codeandweb.com/texturepacker) plugin** to autogenerate your atlases when compiling.
+* **[TexturePacker](https://www.codeandweb.com/texturepacker) plugin** to auto generate your atlases when compiling.
 * **[IntelliJ IDEA](https://www.jetbrains.com/idea/) plugin** to allow using standard run/debug configurations from IDEA.
 * And more ([**Flair logger**](https://github.com/SamYStudiO/flair-logger), **asdoc** generation , **R class** auto generated resource class as Android, ...).
 
 ___
-##### INSTALLATION
-
+#####INSTALLATION
 * [Getting Started](Getting-started)
 * [Typical build.gradle](Typical-build-script)
 
-##### GRADLE
-
+#####GRADLE
 * [Tasks](Gradle-tasks)
 * [Properties](Gradle-properties)
+* [Platform variants]()
+* [Build type variants]()
+* [Product flavor variants]()
 * [Dependencies](Gradle-dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
 
-##### SCAFFOLD (PROJECT STRUCTURE)
-
+#####SCAFFOLD (PROJECT STRUCTURE)
 * [Overview](Scaffold-overview)
 * [Project template](Scaffold-template)
+* [Application signing]()
 
-##### RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
-
-* [Overview]()
-* [AResourceScreen, AResourcePanelScreen, AResourceScrollScreen]()
+#####RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
+* [Overview](Resource-management-overview)
+* [Resource Screen](Resource-screen-classes)
 * [Utils from Flair library]()
 
-##### WORKING WITH VARIANTS
+#####ADDITIONAL PLUGINS
+* [TexturePacker plugin](TexturePacker-plugin)
+* [IDEA plugin](IDEA-plugin)
 
-* [Platform variants]()
-* [Product flavor variants]()
-* [Build type variants]()
-
-##### ADDITIONAL PLUGINS
-
-* [TexturePacker plugin]()
-* [IDEA plugin]()
-
-##### SUPPORT
-
+#####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
 * [Report issue](https://github.com/SamYStudiO/flair-gradle-plugin/issues)
 * [Feature request](https://github.com/SamYStudiO/flair-gradle-plugin/issues)

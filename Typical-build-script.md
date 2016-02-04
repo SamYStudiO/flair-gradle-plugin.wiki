@@ -1,14 +1,14 @@
 Here is a typical build.gradle file you may want to copy/paste to get started.
-To make it works you'll need to uncomment at least one platform support and edit packageName and appId properties.
+To make it works you'll need to uncomment at least one platform support and edit packageName.
 ```
 buildscript {
-    repositories {
-        jcenter( )
-    }
+  repositories {
+    jcenter( )
+  }
 
-    dependencies {
-        classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.0"
-    }
+  dependencies {
+    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.0"
+  }
 }
 
 //apply plugin: "flair.ios" // uncomment to add iOS support
@@ -20,7 +20,7 @@ buildscript {
 flair {
   packageName "" // set your package name here (for example com.hello.world)
 	
-  appId "" // set your application id here
+  appId "" // set your application id here, if empty packageName is used
   appName null // set your app name here or leave null if you want to use your project name
   appVersion "1.0.0"
   appFullScreen true
@@ -49,7 +49,7 @@ flair {
   
   // uncomment if you are targeting armv7 and x86 platform from android
   /*android {
-     productFlavors {
+    productFlavors {
       armv7 {
         
       }

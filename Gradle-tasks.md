@@ -1,7 +1,7 @@
 Here is a listing from all Flair gradle tasks. Note tasks may depend on each other and "incremental task" is on, this means tasks will be executed only if required.
 Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example build/ios, build/ios_debug, build/ios_release, etc... 
 
-### Other tasks
+###Other tasks
 ![other_tasks](images/other_tasks.png)
 
 Tasks listed under other group should not be execute manually, theses tasks are dependencies from other tasks.
@@ -36,14 +36,14 @@ Merge swc libraries from xxx platform/variant into corresponding platform/varian
 
 * **processResourcesXxx**
 
-Merge resource folders from xxx platform/variant into corresponding platform/variant folder in your build folder. This task depends on publishAtlasesXxx if you have applied [TexturePacker plugin]().
+Merge resource folders from xxx platform/variant into corresponding platform/variant folder in your build folder. This task depends on publishAtlasesXxx if you have applied [TexturePacker plugin](TexturePacker-plugin).
 
 * **processSplashsXxx**
 
 Merge splash screens from xxx platform/variant into corresponding platform/variant folder in your build folder.
 
 ===
-### Build tasks
+###Build tasks
 ![build_tasks](images/build_tasks.png)
 
 * **assembleXxx**
@@ -63,7 +63,7 @@ Compile swf into the corresponding platform/variant folder in your build folder.
 Delete your build folder.
 
 ===
-### Package tasks
+###Package tasks
 ![package_tasks](images/package_tasks.png)
 
 * **packageXxx**
@@ -71,7 +71,7 @@ Delete your build folder.
 Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
 
 ===
-### Install tasks
+###Install tasks
 ![install_tasks](images/install_tasks.png)
 
 * **installXxx**
@@ -79,7 +79,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 Install your packaged application from xxx platform/variant to the first connected device. This task depends on packageXxx.
 
 ===
-### Uninstall tasks
+###Uninstall tasks
 ![uninstall_tasks](images/uninstall_tasks.png)
 
 * **uninstallXxx**
@@ -87,7 +87,7 @@ Install your packaged application from xxx platform/variant to the first connect
 Uninstall your xxx platform/variant from the first connected device.
 
 ===
-### Launch tasks
+###Launch tasks
 ![launch_tasks](images/launch_tasks.png)
 
 * **launchAdlXxx**
@@ -96,11 +96,11 @@ Launch your xxx platform/variant using ADL emulator. This task depends on compil
 If your are launching a debug version and want to debug it you need to run a remote debugger first.
 
 ___
-###### IntelliJ users
+######IntelliJ users
 To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
 ![remote_debugger](images/remote_debugger.png)
 Each time you want to debug your application using launchAdlXxx task, run this remote debugger configuration first.
-Note using [IDEA plugin]() will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
+Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
 
 ___
 
@@ -109,7 +109,7 @@ ___
 Launch your xxx platform/variant to the first connected device. This task depends on installXxx.
 
 ===
-### Devices tasks
+###Devices tasks
 ![devices_tasks](images/devices_tasks.png)
 
 * **listDevicesXxx**
@@ -117,7 +117,7 @@ Launch your xxx platform/variant to the first connected device. This task depend
 List all connect devices from the xxx platform.
 
 ===
-### Documentation task
+###Documentation task
 ![documentation_tasks](images/documentation_tasks.png)
 
 * **asdoc**
@@ -125,10 +125,10 @@ List all connect devices from the xxx platform.
 Generate asdoc from your sources class into asdoc folder in your build folder.
 
 ===
-### Texturepacker tasks
+###Texturepacker tasks
 ![texturepacker_tasks](images/texturepacker_tasks.png)
 
-These tasks are available only if you have applied [TexturePacker plugin]().
+These tasks are available only if you have applied [TexturePacker plugin](IDEA-plugin).
 In most cases you won't execute these tasks manually since they are dependencies from other tasks
 
 * **publishAtlasesXxx**

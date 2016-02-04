@@ -1,4 +1,4 @@
-Here is a the structure you should get after Flair plugin is initalized.
+Here is a the structure you should get after Flair plugin is initialized.
 
 ![scaffold](images/scaffold.png)
 
@@ -18,16 +18,28 @@ contains all common files from all targeted platform.
 contains your projects classes.
 
 * **src/main/assets**
-contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this directory wil not be load into memory at startup in contrary to files in resources directory.
+contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this folder wil not be load into memory at startup in contrary to files in resources folder. Learn more about [resource management](Resource-management-overview).
+
+* **src/main/atlases**
+contains texturePacker atlases. Note this folder is generated only if you have applied [TexturePacker plugin](TexturePacker-plugin) in your build.gradle file.
 
 * **src/main/fonts**
-contains all font files.
+contains all font files. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/generated**
-contains Fonts and R classes, theses classes are auto generated from your src/xxx/fonts and src/xxx/resources directories.
+contains Fonts and R classes, theses classes are auto generated from your src/xxx/fonts and src/xxx/resources directories. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/resources**
-contains all resources files that will be loaded into memory at startup, this works pretty much the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
+contains all resources files that will be loaded into memory at startup, this works pretty much the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1). Learn more about [resource management](Resource-management-overview).
 
 **src/ios**, **src/android**, **src/desktop** 
 contains all platform specific files, this includes certificates, icons, splashscreens and app descriptor xml, but you may as well add actionscript, assets, fonts, and resources folders as in your main folder, these will only be compiled/packaged with corresponding platform. Note these platform folders are generated only if you have applied the corresponding plugin in your build.gradle file.
+
+  * **src/{platform}/icons**
+  contains icons for target platform, you should replace with your own (keep file names as is)
+  
+  * **src/{platform}/splashs**
+  contains splash screens for target platform, you should replace with your own (keep file names as is)
+    
+  * **src/{platform}/signing**
+  contains files to sign application. Learn more about [signing your application]().
