@@ -1,4 +1,5 @@
 Flair comes up with a light template so you can already compile and test your project when set up.
+
 ![template](images/template.png)
 
 This template is a great way to start working if you don't want to bother with some common initializations. Here is a listing of what template do for you:
