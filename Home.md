@@ -16,9 +16,10 @@ ___
 #####GRADLE
 * [Tasks](Gradle-tasks)
 * [Properties](Gradle-properties)
-* [Platform variants]()
-* [Build type variants]()
-* [Product flavor variants]()
+* [Platform variants](Gradle-platform-variants)
+* [Build type variants](Gradle-build-type-variants)
+* [Product flavor variants](Gradle-product-flavor-variants)
+* [Variant folders](Gradle-variant-folders)
 * [Dependencies](Gradle-dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
 
 #####SCAFFOLD (PROJECT STRUCTURE)

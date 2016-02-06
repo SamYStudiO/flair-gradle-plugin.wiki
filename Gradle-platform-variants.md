@@ -1,0 +1,54 @@
+When you are targeting multiple platforms, you may need to customize each platform with different properties, you can do this using platform container from your build.gradle file:
+```
+flair {
+
+  appId "com.hello.world"
+  appFullScreen true
+  appAspectRatio "any"
+  appAutoOrient true
+	
+  ios {
+    appIdSuffix ".ios" // "com.hello.world.ios"
+    appFullScreen false
+  }
+	
+  android {
+    appIdSuffix ".android" // "com.hello.world.android"
+    packageX86 true
+  }
+  
+  desktop {
+    appIdSuffix ".desktop" // "com.hello.world.desktop"
+  }
+}
+```
+You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default flair properties container, properties from platform containers overwrite ones from default flair properties.
+You may used any [Flair properties](Gradle-properties) in platform container but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are flair global properties.
+
+In your code you may access which platform is executing using compilation constants:
+
+* PLATFORM::IOS
+* PLATFORM::ANDROID
+* PLATFORM::DESKTOP
+
+Theses constants will be set to true or false depending which version you are running.
+```as3
+...
+if( PLATFORM::IOS )
+{
+  // do stuff only if ios
+}
+
+PLATFORM::IOS
+{
+public function myFunction(){}
+}
+
+PLATFORM::ANDROID
+{
+public function myFunction(){}
+}
+
+```
+
+Learn more about compilation constants from [Adobe documentation](http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7abd.html).

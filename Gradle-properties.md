@@ -2,17 +2,17 @@
 ```
 flair {
   moduleName "app"
-  packageName ""
+  packageName null
   autoGenerateVariantDirectories true
 
   debug false
   generateAtfTexturesFromDrawables false
 
-  appId "${ packageName }"
+  appId "{packageName}"
   appIdSuffix ""
   appName project.name
   appNameSuffix ""
-  appFileName "${ appName }${ appNameSuffix }"
+  appFileName "{appName}{appNameSuffix}"
   appVersion "1.0.0"
   appFullScreen true
   appAspectRatio "any"
@@ -21,9 +21,10 @@ flair {
   appDefaultSupportedLanguages "en"
 
   compileMainClass //default is platform dependent
-  compileOption ""
+  compileOption // add a compile argument
+  compileOptions // add multiple compile arguments
 
-  packageTarget null
+  packageTarget //default is platform dependent
   packageX86 false
   packageExcludeResources //default is platform dependent
   packageConnect null
@@ -46,7 +47,8 @@ flair {
   adlPubId null
   adlNoDebug false
   adlAtLogin false
-  adlParameter ""
+  adlParameter // add a adl argument
+  adlParameters // add multiple adl arguments
 }
 ```
 ===
@@ -141,4 +143,4 @@ Properties to configure ADL emulator when using tasks from **launch** group.
 * **adlAtLogin**
 * **adlParameter**, **adlParameters**
 
-Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html#WS5b3ccc516d4fbf351e63e3d118666ade46-7f65) for adl options.
+Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html) for adl options.

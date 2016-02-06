@@ -66,7 +66,7 @@ You should see a new folder (app) from your project tree with all files to get s
 
 ___
 ######IntelliJ users
-If you added IDEA plugin and your app folder is not linked to a flash project (F symbol on your app folder), go to File>New>Module from Existing Sources...> and browse to your app folder, then select app.iml file.
+If you added IDEA plugin and your app folder is not linked to a flash project (F symbol over your app folder ![flash_module](images/flash_module.png)), go to File>New>Module from Existing Sources...> and browse to your app folder, then select app.iml file.
 
 ___
 
@@ -77,7 +77,7 @@ flair {
   packageName "com.hello.world"
 }
 ```
-This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you choosed.
+This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you've chosen.
 
 ===
 From here you may learn more about [generated structure](Scaffold-overview).
