@@ -70,7 +70,7 @@ If you added IDEA plugin and your app folder is not linked to a flash project (F
 
 ___
 
-Note you may change your root app folder name using following flair property:
+Note you may change your root app folder name using following Flair property:
 ```
 flair {
   moduleName "app" // change your root folder here
@@ -80,4 +80,4 @@ flair {
 This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you've chosen.
 
 ===
-From here you may learn more about [generated structure](Scaffold-overview).
+From here you may learn more about [generated structure](Scaffold-overview) under app folder.

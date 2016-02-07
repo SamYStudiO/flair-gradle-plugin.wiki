@@ -18,7 +18,7 @@ Adding these build types will automatically create new tasks, this means for exa
 * compileIosRelease
 * ...
 
-You may then customized each build types using any [Flair properties](Gradle-properties) but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are flair global properties.
+You may then customized each build types using any [Flair properties](Gradle-properties) but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are Flair global properties.
 ```
 flair {
 

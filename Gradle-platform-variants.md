@@ -22,8 +22,8 @@ flair {
   }
 }
 ```
-You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default flair properties container, properties from platform containers overwrite ones from default flair properties.
-You may used any [Flair properties](Gradle-properties) in platform container but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are flair global properties.
+You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default Flair properties container, properties from platform containers overwrite ones from default Flair properties.
+You may used any [Flair properties](Gradle-properties) in platform container but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are Flair global properties.
 
 In your code you may access which platform is executing using compilation constants:
 

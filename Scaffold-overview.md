@@ -42,4 +42,4 @@ contains all platform specific files, this includes certificates, icons, splashs
   contains splash screens for target platform, you should replace with your own (keep file names as is)
     
   * **src/{platform}/signing**
-  contains files to sign application. Learn more about [signing your application]().
+  contains files to sign application. Learn more about [signing your application](Scaffold-application-signing).

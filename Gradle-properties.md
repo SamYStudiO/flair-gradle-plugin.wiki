@@ -56,11 +56,11 @@ flair {
 Properties used to configure Flair.
 
 * **moduleName**
-Name of the root directory containing all project files
+Name of the root directory containing all project files.
 * **packageName**
-Name of the root package containing actionscript files (for example com.hello.world)
+Name of the root package containing actionscript files (for example com.hello.world).
 * **autoGenerateVariantDirectories**
-if true a variant directory is automatically added under src folder when you add a new [variant]()
+if true a variant directory is automatically added under src folder when you add a new variant.
 
 ===
 ####App descriptor properties
@@ -68,15 +68,15 @@ Theses properties will be written in your app descriptor files when using assemb
 
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
-* **appIdSuffix** Add a suffix to current app id this may be useful when using different [variants]()
-* **appNameSuffix** Add a suffix to current app name this may be useful when using different [variants]()
-* **appDefaultSupportedLanguages** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources
+* **appIdSuffix** Add a suffix to current app id this may be useful when using different variants.
+* **appNameSuffix** Add a suffix to current app name this may be useful when using different variants.
+* **appDefaultSupportedLanguages** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources.
 
 ===
 ####Compile properties
 Properties to configure compilation when using compileXxx tasks from **build** group.
 
-* **compileMainClass** Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform
+* **compileMainClass** Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform.
 * **compileOption** , **compileOptions** Additional options you may want to add to compiler, for example:
 ```
 compileOption "-swf-version=30"
@@ -106,31 +106,16 @@ Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WS901d38e593cd
 ####Signing properties
 Properties to configure signing when packaging.
 
-* **signingProvisioningProfile** default values are set as following:
-  * target **ipa-app-store**: src/ios/signing/store/profile.mobileprovision
-  * target **ipa-ad-hoc**: src/ios/signing/adhoc/profile.mobileprovision
-  * any **other target**: src/ios/signing/development/profile.mobileprovision
-* **signingKeyStore** default values are set as following:
-  * **Ios**
-    * target **ipa-app-store**: src/ios/signing/store/certificate.p12
-    * target **ipa-ad-hoc**: src/ios/signing/adhoc/certificate.p12
-    * any **other target**: src/ios/signing/development/certificate.p12
-  * **Android**: src/android/signing/certificate.p12
-  * **Desktop**: src/desktop/signing/certificate.p12
-* **signingStorePass** default values are set as following:
-  * **Ios**
-    * target **ipa-app-store**: content from src/ios/signing/store/password.txt
-    * target **ipa-ad-hoc**: content from src/ios/signing/adhoc/password.txt
-    * any **other target**: content from src/ios/signing/development/password.txt
-  * **Android**: content from src/android/signing/password.txt
-  * **Desktop**: content from src/desktop/signing/password.txt
+* **signingProvisioningProfile**
+* **signingKeyStore**
+* **signingStorePass**
 * **signingAlias**
 * **signingProviderName**
 * **signingTsa**
 * **signingKeyPass**
 * **signingStoreType**
 
-Check [Adobe documentation](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) for signing options.
+Check [signing your application](Scaffold-application-signing) and [Adobe documentation](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) for signing options.
 
 ===
 ####ADL properties
