@@ -16,7 +16,7 @@ ___
 #####SCAFFOLD (PROJECT STRUCTURE)
 * [Overview](Scaffold-overview)
 * [Project template](Scaffold-template)
-* [Application signing]()
+* [Application signing](Scaffold-application-signing)
 
 #####GRADLE
 * [Tasks](Gradle-tasks)
@@ -30,7 +30,7 @@ ___
 #####RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
 * [Overview](Resource-management-overview)
 * [Resource Screen](Resource-screen-classes)
-* [Utils from Flair library]()
+* [Utils from Flair library](Utils-from-Flair-library)
 
 #####ADDITIONAL PLUGINS
 * [TexturePacker plugin](TexturePacker-plugin)
