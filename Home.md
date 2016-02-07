@@ -13,6 +13,11 @@ ___
 * [Getting Started](Getting-started)
 * [Typical build.gradle](Typical-build-script)
 
+#####SCAFFOLD (PROJECT STRUCTURE)
+* [Overview](Scaffold-overview)
+* [Project template](Scaffold-template)
+* [Application signing]()
+
 #####GRADLE
 * [Tasks](Gradle-tasks)
 * [Properties](Gradle-properties)
@@ -21,11 +26,6 @@ ___
 * [Product flavor variants](Gradle-product-flavor-variants)
 * [Variant folders](Gradle-variant-folders)
 * [Dependencies](Gradle-dependencies) (Add your own sources, libraries, assets, etc... using different folders than default ones) 
-
-#####SCAFFOLD (PROJECT STRUCTURE)
-* [Overview](Scaffold-overview)
-* [Project template](Scaffold-template)
-* [Application signing]()
 
 #####RESOURCE MANAGEMENT (FLAIR ACTIONSCRIPT LIBRARY)
 * [Overview](Resource-management-overview)

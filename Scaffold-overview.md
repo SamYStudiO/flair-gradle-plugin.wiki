@@ -27,7 +27,7 @@ contains texturePacker atlases. Note this folder is generated only if you have a
 contains all font files. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/generated**
-contains Fonts and R classes, theses classes are auto generated from your src/xxx/fonts and src/xxx/resources directories. Learn more about [resource management](Resource-management-overview).
+contains Fonts and R classes, these classes are auto generated from your src/xxx/fonts and src/xxx/resources directories. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/resources**
 contains all resources files that will be loaded into memory at startup, this works pretty much the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1). Learn more about [resource management](Resource-management-overview).

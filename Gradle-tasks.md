@@ -4,7 +4,7 @@ Most tasks are platform/variant dependent, when they need to write into your bui
 ###Other tasks
 ![other_tasks](images/other_tasks.png)
 
-Tasks listed under other group should not be execute manually, theses tasks are dependencies from other tasks.
+Tasks listed under other group should not be execute manually, these tasks are dependencies from other tasks.
 
 * **processAppDescriptorXxx**
 
