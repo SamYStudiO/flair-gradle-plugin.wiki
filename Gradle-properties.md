@@ -18,7 +18,7 @@ flair {
   appAspectRatio "any"
   appAutoOrient true
   appDepthAndStencil false
-  appDefaultSupportedLanguages "en"
+  appDefaultSupportedLanguage "en"
 
   compileMainClass //default is platform dependent
   compileOption // add a compile argument
@@ -70,7 +70,7 @@ Theses properties will be written in your app descriptor files when using assemb
 These properties will be written in their equivalent from app descriptor.
 * **appIdSuffix** Add a suffix to current app id this may be useful when using different variants.
 * **appNameSuffix** Add a suffix to current app name this may be useful when using different variants.
-* **appDefaultSupportedLanguages** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources.
+* **appDefaultSupportedLanguage** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources.
 
 ===
 ####Compile properties
