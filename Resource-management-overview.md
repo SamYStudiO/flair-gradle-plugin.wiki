@@ -7,7 +7,7 @@ contains any files that will be packaged into application but you'll need to loa
 * **src/main/fonts**
 contains all font files.
 * **src/main/resources**
-contains all resources files that will be loaded into memory at startup with Starling ```AssetManager```, this works pretty much the same as [android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
+contains all resources files that will be loaded into memory at startup with Starling ```AssetManager```, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
 
 You may add same directories from each platform/variant folder to add specific resources, for example :
 
@@ -33,7 +33,7 @@ loader.load( request );
 
 ===
 ###FONTS
-Adding fonts in this folder will auto generate Fonts.as under src/main/generated folder. This means once you add a font here you'll be able to access it through your code.
+Adding fonts in this folder will auto generate *Fonts.as* under *src/main/generated* folder. This means once you add a font here you'll be able to access it through your code.
 For example adding Arial.ttf will generate :
 ```as3
 public static const ARIAL : String = "Arial";
@@ -70,7 +70,7 @@ For better generation always use CamelCase with your font name :
 
 ___
 ######WARNING
-If you have any problem generating Fonts.as class you may need to refresh your gradle script and/or your project tree.
+If you have any problem generating *Fonts.as* class you may need to refresh your gradle script and/or your project tree.
 You may have this problem when you just start your IDE, in that case the process that listen for changes in your resources folder may have not be initialized.
 
 ___
@@ -92,12 +92,12 @@ Flair works pretty much the same but with some restrictions. Resource folders su
 
 Qualifiers supported are:
 
-* Language and region (en, fr, en-rUS, fr-rCA)
-* smallestWidth (sw320dp , sw720dp)
+* Language and region (en, fr, en-rUS, fr-rCA, ...)
+* smallestWidth (sw320dp , sw720dp, ...)
 * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi)
 
-As when adding fonts once you add a resource file it will auto generate src/main/generated/R.as so you get quick access to that resource.
-For example adding a image (image.png) in a drawable folder will generate in yout R.as class:
+As when adding fonts once you add a resource file it will auto generate *src/main/generated/R.as* so you get quick access to that resource.
+For example adding a image (image.png) in a drawable folder will generate in your *R.as* class:
 ```as3
 public const image : Texture = getDrawable( "image" );
 ```
@@ -106,7 +106,7 @@ In your code you may then do as following:
 var image : Image = new Image( R.drawable.image );
 ```
 
-As for drawable access here is an example for each resource type:
+Examples for each resource type:
 ```as3
 var sound : SoundChannel = R.sound.sound_id; // (sound file from raw folder)
 var object : Object = R.object.object_id; // (json file from raw folder)
@@ -123,7 +123,7 @@ Note accessing resource in Flair give you direct typed reference to that resourc
 
 ___
 ######WARNING
-If you have any problem generating R.as class you may need to refresh your gradle script and/or your project tree.
+If you have any problem generating *R.as* class you may need to refresh your gradle script and/or your project tree.
 You may have this problem when you just start your IDE, in that case the process that listen for changes in your resources folder may have not be initialized.
 
 ___
