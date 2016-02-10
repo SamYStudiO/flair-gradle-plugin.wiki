@@ -8,51 +8,57 @@ Tasks listed under other group should not be execute manually, these tasks are d
 
 * **processAppDescriptorXxx**
 
-Merge app descriptor xml from xxx platform/variant with your app Flair properties into corresponding platform/variant folder in your build folder.
+Merge app descriptor xml from xxx platform/variant with your app Flair properties into your build folder. This task depends on processExtensionsXxx.
 
 * **processAsLibrariesXxx**
 
-Merge actionscript libraries from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge actionscript libraries from xxx platform/variant into your build folder.
 
 * **processAssetsXxx**
 
-Merge asset folders from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge asset folders from xxx platform/variant into your build folder.
 
 * **processClassesXxx**
 
-Merge actionscript source classes from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge actionscript source classes from xxx platform/variant into your build folder.
 
 * **processExtensionsXxx**
 
-Merge air native extensions from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge air native extensions from xxx platform/variant into your build folder.
 
 * **processIconsXxx**
 
-Merge icons from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge icons from xxx platform/variant into your build folder.
 
 * **processLibrariesXxx**
 
-Merge swc libraries from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge swc libraries from xxx platform/variant into your build folder.
 
 * **processResourcesXxx**
 
-Merge resource folders from xxx platform/variant into corresponding platform/variant folder in your build folder. This task depends on publishAtlasesXxx if you have applied [TexturePacker plugin](TexturePacker-plugin).
+Merge resource folders from xxx platform/variant into your build folder. This task depends on publishAtlasesXxx if you have applied [TexturePacker plugin](TexturePacker-plugin).
 
 * **processSplashsXxx**
 
-Merge splash screens from xxx platform/variant into corresponding platform/variant folder in your build folder.
+Merge splash screens from xxx platform/variant into your build folder.
 
 ===
 ###Build tasks
 ![build_tasks](images/build_tasks.png)
 
+* **assembleAll**, **assembleAllXxx**
+
+Theses tasks are handler for assembleXxx tasks, this means it will execute multiple assembleXxx at once.
+For example assembleAll will assemble all variants, assembleAllDebug will assemble all debug version from all platforms, etc...
+
 * **assembleXxx**
 
 Merge all resources from the xxx platform/variant in your build folder. This tasks depends on all processXxx tasks.
 
-* **assemble**
+* **compileAll**, **compileAllXxx**
 
-Merge all resources from all platforms/variants in your build folder, each platform/variant got their own sub folder. This task depends on all assembleXxx tasks.
+Theses tasks are handler for compileXxx tasks, this means it will execute multiple compileXxx at once.
+For example compileAll will compile all variants, compileAllDebug will compile all debug version from all platforms, etc...
 
 * **compileXxx**
 
@@ -65,6 +71,11 @@ Delete your build folder.
 ===
 ###Package tasks
 ![package_tasks](images/package_tasks.png)
+
+* **packageAll**, **packageAllXxx**
+
+Theses tasks are handler for packageXxx tasks, this means it will execute multiple packageXxx at once.
+For example packageAll will package all variants, packageAllDebug will package all debug version from all platforms, etc...
 
 * **packageXxx**
 
@@ -92,7 +103,7 @@ Uninstall your xxx platform/variant from the first connected device.
 
 * **launchAdlXxx**
 
-Launch your xxx platform/variant using ADL emulator. This task depends on compileXxx ,processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
+Launch your xxx platform/variant using ADL emulator. This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
 If your are launching a debug version and want to debug it you need to run a remote debugger first.
 
 ___
@@ -129,9 +140,9 @@ Generate asdoc from your sources class into asdoc folder in your build folder.
 ![texturepacker_tasks](images/texturepacker_tasks.png)
 
 These tasks are available only if you have applied [TexturePacker plugin](IDEA-plugin).
-In most cases you won't execute these tasks manually since they are dependencies from other tasks
 
-* **publishAtlasesXxx**
+* **publishAtlases**
 
-Generate atlases from your tps files.
+Generate atlases from your tps files under src folder. You'll need to execute this task each time you add new assets in your atlases to make resource available from [R class](Resource-management-overview#resources).
+If you're just updating assets already in your atlases this is not required since next compilation will execute this task.
 
