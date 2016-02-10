@@ -60,17 +60,17 @@ Name of the root directory containing all project files.
 * **packageName**
 Name of the root package containing actionscript files (for example com.hello.world).
 * **autoGenerateVariantDirectories**
-if true a variant directory is automatically added under src folder when you add a new variant.
+if true a variant directory is automatically added under *src* folder when you add a new variant.
 
 ===
 ####App descriptor properties
-Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group.
+Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group or any task that depends on assembleXxx.
 
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
 * **appIdSuffix** Add a suffix to current app id this may be useful when using different variants.
 * **appNameSuffix** Add a suffix to current app name this may be useful when using different variants.
-* **appDefaultSupportedLanguage** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources.
+* **appDefaultSupportedLanguage** this is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources by scanning values folders.
 
 ===
 ####Compile properties
@@ -88,12 +88,15 @@ Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e9
 ####Package properties
 Properties to configure packaging when using tasks from **package** group.
 
-* **packageExcludeResources**
+* **packageExcludeResources** This property allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
+  * Ios: [ "drawable*-ldpi*/**" , "drawable*-mdpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ] > only xhdpi and xxhdpi (x2 et x3) are packaged. By default Flair exclude mdpi (x1) drawables, this mean 1st generation devices will use scaled drawables from xhdpi.
+  * Android: [ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ] > include all but ldpi and xxxhdpi, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
+  * Desktop: [ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ] > exclude all but xhdpi. 
 * **packageTarget** If you don't set package target default will be as following:
   * Ios: *ipa-debug* if debug is true else *ipa-test*
   * Android: *apk-debug* if debug is true else *apk-captive-runtime*
   * Desktop: *native* as this is the only supported target for Desktop platform
-* **packageX86**
+* **packageX86** Set to true to use x86 architecture instead of armv7 (Android only).
 * **packageConnect**
 * **packageListen**
 * **packageSampler**
