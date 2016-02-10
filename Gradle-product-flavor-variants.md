@@ -1,4 +1,4 @@
-Additionally to [build types](Gradle-build-type-variants) you may need to have different app version. For example a free/paid version or an armv7/x86 version with Android.
+Additionally to [build types](Gradle-build-type-variants) you may need to have different app versions. For example a free/paid version or an armv7/x86 version with Android.
 You may create these variants using product flavors and adding any [Flair properties](Gradle-properties):
 ```
 flair {
