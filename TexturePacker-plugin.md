@@ -9,7 +9,7 @@ ___
 In order to work [command line tool](https://www.codeandweb.com/texturepacker/documentation#install-command-line) from TexturePacker need to be installed
 
 ___
-This will add tasks to publish your atlas (.tps) files under texturepacker group, though you may not run these tasks manually since they will be added as dependencies from tasks you may use (compile, package, etc...).
+This will add task to publish your atlas (.tps) files under texturepacker group.
 This will also create a tps file under src/main/atlases.
 
 ![atlases](images/atlases.png)
