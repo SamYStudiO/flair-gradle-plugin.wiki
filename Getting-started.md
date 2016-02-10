@@ -1,5 +1,5 @@
 ####Link plugin
-First things first, you need to **create a new gradle project**, once project is created you have to **edit your build.gradle file** to apply Flair plugin. Plugin can be donwloaded from jcenter or maven repositories:
+First things first, you need to **create a new gradle project**, once project is created you have to edit your **build.gradle** file to apply Flair plugin. Plugin can be donwloaded from **jcenter** or **maven** repositories:
 ```
 buildscript {
   repositories {
@@ -30,7 +30,7 @@ Note using **flair.all** adds all platform plugins, you still have to add [Textu
 
 ===
 ####Add your SDK
-Refresh your gradle script and your project tree to see **local.properties file** added to your project root, then edit it with a **valid AIR SDK path** (FLEX SDK is ok if you've merged a AIR SDK with it but only AIR SDK is required). Note if you are using a cvs you should exclude local.properties file since it contains informations from your environment.
+Refresh your gradle script and your project tree to see **local.properties** file added to your project root, then edit it with a **valid AIR SDK path** (FLEX SDK is ok if you've merged a AIR SDK with it but only AIR SDK is required). Note if you are using a cvs you should exclude local.properties file since it contains information from your environment.
 
 ===
 ####Set your package root name
@@ -66,7 +66,7 @@ You should see a new folder (app) from your project tree with all files to get s
 
 ___
 ######IntelliJ users
-If you added IDEA plugin and your app folder is not linked to a flash project (F symbol over your app folder ![flash_module](images/flash_module.png)), go to File>New>Module from Existing Sources...> and browse to your app folder, then select app.iml file.
+If you added IDEA plugin and your app folder is not linked to a flash project (F symbol over your app folder ![flash_module](images/flash_module.png)), go to *File>New>Module from Existing Sources...>* and browse to your app folder, then select app.iml file.
 
 ___
 
