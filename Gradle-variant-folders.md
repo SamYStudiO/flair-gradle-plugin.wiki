@@ -1,7 +1,7 @@
 Each time you add a new variant in your build.gradle script ([platform](Gradle-platform-variants), [build type](Gradle-build-type-variants) or [product flavor](Gradle-product-flavor-variants), this will create a new corresponding folder under your *src* folder.
-For example applying *flair.android* plugin adds *src/android* folder. These folders may contain any folder/file you may find under *src/main* folder but generated folder, this is useful when you need specific resources for your variant version. Here is a desscription on how Flair look up in different folders to find the right resources.
+For example applying *flair.android* plugin adds *src/android* folder. These folders may contain any folder/file you may find under *src/main* folder but generated folder, this is useful when you need specific resources for your variant version. Here is a description on how Flair look up in different folders to find the right resources.
 
-You may disabled variant folders auto generation (but platform ones) using ```autoGenerateVariantDirectories``` properties.
+Note you may disabled variant folders auto generation (but platform ones) using ```autoGenerateVariantDirectories``` properties.
 ```
 flair {
   autoGenerateVariantDirectories false
