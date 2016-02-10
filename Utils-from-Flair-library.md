@@ -32,7 +32,8 @@ o.data = [ "a" , "b" , "c" ];
 
 trace( stringify( o ) );
 
-/*[$stringify
+// output
+[$stringify
 { #0
   - value : int = 10
   - data : Array =
@@ -43,7 +44,7 @@ trace( stringify( o ) );
   }
   - hello : String = world
 }
-]*/
+]
 ```
 
 
