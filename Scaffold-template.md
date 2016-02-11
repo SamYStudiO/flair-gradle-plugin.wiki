@@ -14,6 +14,24 @@ This template is a great way to start working if you don't want to bother with s
 * Create a Starling main class (src/main/actionscript/{packageName}/view/StarlingMain.as)
 * Create 2 demo screens (src/main/actionscript/{packageName}/view/home/HomeScreen.as and otherScreen/OtherScreen.as)
 
-You may delete these files if you want to start on your own but keep in mind if you want to use [Flair resource management](Resource-management-overview) your **Starling main class should inherit from AResourceScreen, AResourceScrollScreen or AResourcePanelScreen**. 
+You may delete these files if you want to start on your own but keep in mind if you want to use [Flair resource management](Resource-management-overview) your **Starling main class should inherit from AResourceScreen, AResourceScrollScreen or AResourcePanelScreen**.
+ 
+Note Starling is initialized to scale stage depending on current device bucket (mdpi, xhdpi, etc...) with mdpi as the reference.
+This means all positioning and sizing need to be set for mdpi, for example:
+```
+myDisplayObject.x = 50;
+```
+is convert to 
+ldpi > 37.5 (x0.75)
+mdpi > 50 (x1)
+hdpi > 75 (x1.5)
+xhdpi > 100 (x2)
+xxhdpi > 300 (x3)
+xxxhdpi > 400 (x4)
+
+If your mockups are designed for xxhdpi, you'll need to divide by 3 all positioning and sizing from your mockup.
+
+
+
 
 
