@@ -93,6 +93,7 @@ Additional options you may want to add to compiler, for example:
   compileOption "-swf-version=30"
   compileOptions "-swf-version=30" , "-define+=CONFIG::HELLO,world"
   ```
+
 Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7a92.html) for compiler options.
 
 ===
