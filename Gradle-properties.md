@@ -118,10 +118,8 @@ If you don't set package target default will be as following:
   *apk-debug* if debug is true else *apk-captive-runtime*
   * **Desktop**
   *native* as this is the only supported target for Desktop platform
-
 * **packageX86**
 Set to true to use x86 architecture instead of armv7 (Android only).
-
 * **packageConnect**
 * **packageListen**
 * **packageSampler**
