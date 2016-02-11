@@ -91,7 +91,7 @@ Properties to configure packaging when using tasks from **package** group.
 * **packageExcludeResources** This property allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
   * Ios: [ "drawable*-ldpi*/**" , "drawable*-mdpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ] > only xhdpi and xxhdpi (x2 et x3) are packaged. By default Flair exclude mdpi (x1) drawables, this mean 1st generation devices will use scaled drawables from xhdpi.
   * Android: [ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ] > include all but ldpi and xxxhdpi, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
-  * Desktop: [ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ] > exclude all but xhdpi. 
+  * Desktop: [ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ] > exclude all but mdpi (standard screens) and xhdpi (for retina mac screens). 
 * **packageTarget** If you don't set package target default will be as following:
   * Ios: *ipa-debug* if debug is true else *ipa-test*
   * Android: *apk-debug* if debug is true else *apk-captive-runtime*
