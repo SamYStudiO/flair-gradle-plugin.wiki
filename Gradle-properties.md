@@ -57,8 +57,10 @@ Properties used to configure Flair.
 
 * **moduleName**
 Name of the root directory containing all project files.
+
 * **packageName**
 Name of the root package containing actionscript files (for example com.hello.world).
+
 * **autoGenerateVariantDirectories**
 if true a variant directory is automatically added under *src* folder when you add a new variant.
 
@@ -68,10 +70,13 @@ Theses properties will be written in your app descriptor files when using assemb
 
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
+
 * **appIdSuffix**
 Add a suffix to current app id this may be useful when using different variants.
+
 * **appNameSuffix**
 Add a suffix to current app name this may be useful when using different variants.
+
 * **appDefaultSupportedLanguage**
 This is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources by scanning values folders.
 
@@ -81,6 +86,7 @@ Properties to configure compilation when using compileXxx tasks from **build** g
 
 * **compileMainClass**
 Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform.
+
 * **compileOption** , **compileOptions**
 Additional options you may want to add to compiler, for example:
 ```
