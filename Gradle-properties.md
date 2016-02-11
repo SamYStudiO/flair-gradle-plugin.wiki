@@ -153,7 +153,6 @@ Adl emulator screen size
 
 * **adlScreenDpi**
 Adl emulator screen dpi (undocumented from Adobe documentation)
-
 * **adlPubId**
 * **adlNoDebug**
 * **adlAtLogin**
