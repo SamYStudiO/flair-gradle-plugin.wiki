@@ -33,14 +33,14 @@ loader.load( request );
 
 ===
 ###FONTS
-Adding fonts in this folder will auto generate *Fonts.as* under *src/main/generated* folder. This means once you add a font here you'll be able to access it through your code.
+Adding fonts in this folder will auto generate *Fonts.as* under *src/main/generated* folder using generated/generateFontsClass task. This means once you add a font here you'll be able to access it through your code.
 For example adding Arial.ttf will generate :
 ```as3
 public static const ARIAL : String = "Arial";
 [Embed(source="/Arial.ttf",fontFamily="Arial",fontWeight="normal",fontStyle="normal",mimeType="application/x-font",embedAsCFF="false")]
 private static var ARIAL_CLASS : Class;
 ```
-You may then get back to your code :
+You may then execute generated/generateFontsClass task and get back to your code :
 ```as3
 var tf : TextFormat = new TextFormat( Fonts.ARIAL );
 ```
@@ -68,13 +68,6 @@ For better generation always use CamelCase with your font name :
 * arialitaliccff > avoid this
 * verdanabold >avoid this
 
-___
-######WARNING
-If you have any problem generating *Fonts.as* class you may need to refresh your gradle script and/or your project tree.
-You may have this problem when you just start your IDE, in that case the process that listen for changes in your resources folder may have not be initialized.
-
-___
-
 ===
 ###RESOURCES
 Reading [Providing Resources](http://developer.android.com/guide/topics/resources/providing-resources.html) from Android documentation is a great start to understand how Flair works.
@@ -96,12 +89,12 @@ Qualifiers supported are:
 * smallestWidth (sw320dp , sw720dp, ...)
 * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi)
 
-As when adding fonts once you add a resource file it will auto generate *src/main/generated/R.as* so you get quick access to that resource.
+As when adding fonts once you add a resource file it will auto generate *src/main/generated/R.as* using generated/generateResourcesClass task so you get quick access to that resource.
 For example adding a image (image.png) in a drawable folder will generate in your *R.as* class:
 ```as3
 public const image : Texture = getDrawable( "image" );
 ```
-In your code you may then do as following:
+After executin generated/generateFontsClass task, in your code you may then do as following:
 ```as3
 var image : Image = new Image( R.drawable.image );
 ```
@@ -121,10 +114,18 @@ var string : String = R.string.string_id;  // (string value from a xml inside va
 
 Note accessing resource in Flair give you direct typed reference to that resource, this is different from Android that gives you an id as reference. 
 
+===
+###AUTO EXECUTE generateFontsClass AND generateResourcesClass TASKS
+If you don't want to run generateFontsClass and generateResourcesClass each time you add/edit files in your fonts and resources folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
+From your terminal run:
+```
+gradlew -t generateFontsClass generateResourcesClass
+```
+This will add a watcher for fonts and resources folders so each time changes are detected these tasks will be executed automatically.
+
 ___
 ######WARNING
-If you have any problem generating *R.as* class you may need to refresh your gradle script and/or your project tree.
-You may have this problem when you just start your IDE, in that case the process that listen for changes in your resources folder may have not be initialized.
+If you add a [product flavor](Gradle-product-flavor-variants) or a [build type](Gradle-build-type-variants) after running continuous build, you'll need to stop it and restart it so these new variant folders are under watch as well.
 
 ___
 

@@ -128,6 +128,18 @@ Launch your xxx platform/variant to the first connected device. This task depend
 List all connect devices from the xxx platform.
 
 ===
+###Generated tasks
+![generated_tasks](images/generated_tasks.png)
+
+* **generateFontsClass**
+
+Generate Fonts class under *src/main/generated* with font files under *src/{variant}/fonts* folder. Learn more from [resource management](Resource-management-overview).
+
+* **generateResourcesClass**
+
+Generate R class under *src/main/generated* with resources files under *src/{variant}/resources* folder. Learn more from [resource management](Resource-management-overview).
+
+===
 ###Documentation task
 ![documentation_tasks](images/documentation_tasks.png)
 
