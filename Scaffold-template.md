@@ -22,12 +22,13 @@ This means all positioning and sizing need to be set for mdpi, for example:
 myDisplayObject.x = 50;
 ```
 is convert to 
-ldpi > 37.5 (x0.75)
-mdpi > 50 (x1)
-hdpi > 75 (x1.5)
-xhdpi > 100 (x2)
-xxhdpi > 300 (x3)
-xxxhdpi > 400 (x4)
+
+* ldpi > 37.5 (x0.75)
+* mdpi > 50 (x1)
+* hdpi > 75 (x1.5)
+* xhdpi > 100 (x2)
+* xxhdpi > 300 (x3)
+* xxxhdpi > 400 (x4)
 
 If your mockups are designed for xxhdpi, you'll need to divide by 3 all positioning and sizing from your mockup.
 
