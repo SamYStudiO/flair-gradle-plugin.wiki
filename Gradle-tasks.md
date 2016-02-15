@@ -42,6 +42,15 @@ Merge resource folders from xxx platform/variant into your build folder. This ta
 
 Merge splash screens from xxx platform/variant into your build folder.
 
+* **processSigningXxx**
+
+Merge signing from xxx platform/variant into your build folder.
+
+* **preparePackageXxx**
+
+Process and compile from xxx platform/variant into your build folder so everything is ready to package application.
+This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx, processSplashsXxx and processSigningXxx.
+
 ===
 ###Build tasks
 ![build_tasks](images/build_tasks.png)
@@ -62,7 +71,7 @@ For example compileAll will compile all variants, compileAllDebug will compile a
 
 * **compileXxx**
 
-Compile swf into the corresponding platform/variant folder in your build folder. This task depends on processClassesXxx, processAsLibrariesXxx and processLibrariesXxx.
+Compile swf into the corresponding platform/variant folder in your build folder. This task depends on processClassesXxx, processAsLibrariesXxx, processLibrariesXxx and processExtensionsXxx.
 
 * **clean**
 
@@ -79,7 +88,7 @@ For example packageAll will package all variants, packageAllDebug will package a
 
 * **packageXxx**
 
-Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
+Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on preparePackageXxx.
 
 ===
 ###Install tasks
@@ -103,7 +112,7 @@ Uninstall your xxx platform/variant from the first connected device.
 
 * **launchAdlXxx**
 
-Launch your xxx platform/variant using ADL emulator. This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx and processSplashsXxx.
+Launch your xxx platform/variant using ADL emulator. This task depends on preparePackageXxx.
 If your are launching a debug version and want to debug it you need to run a remote debugger first.
 
 ___
