@@ -115,18 +115,18 @@ Uninstall your xxx platform/variant from the first connected device.
 Launch your xxx platform/variant using ADL emulator. This task depends on preparePackageXxx.
 If your are launching a debug version and want to debug it you need to run a remote debugger first.
 
+* **launchDeviceXxx**
+
+Launch your xxx platform/variant to the first connected device. This task depends on installXxx.
+
 ___
 ######IntelliJ users
 To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
 ![remote_debugger](images/remote_debugger.png)
-Each time you want to debug your application using launchAdlXxx task, run this remote debugger configuration first.
+Each time you want to debug your application using launchXxx task, run this remote debugger configuration (you need to run it first with launchAdlXxx though you may run it after launchDeviceXxx).
 Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
 
 ___
-
-* **launchDeviceXxx**
-
-Launch your xxx platform/variant to the first connected device. This task depends on installXxx.
 
 ===
 ###Devices tasks
