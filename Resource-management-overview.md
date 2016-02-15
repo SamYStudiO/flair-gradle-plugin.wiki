@@ -115,7 +115,7 @@ var string : String = R.string.string_id;  // (string value from a xml inside va
 Note accessing resource in Flair give you direct typed reference to that resource, this is different from Android that gives you an id as reference. 
 
 ===
-###AUTO EXECUTE generateFontsClass AND generateResourcesClass TASKS
+###AUTO GENERATE FONTS AND RESOURCES CLASSES
 If you don't want to run generateFontsClass and generateResourcesClass each time you add/edit files in your fonts and resources folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
 From your terminal run:
 ```
