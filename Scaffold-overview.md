@@ -30,7 +30,7 @@ contains all font files. Learn more about [resource management](Resource-managem
 * **src/main/generated**
 contains Fonts and R classes, these classes are auto generated from your src/{variant}/fonts and src/{variant}/resources directories. Learn more about [resource management](Resource-management-overview).
 
-* **src/main/resources**
+* **src/main/res**
 contains all resources files that will be loaded into memory at startup, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1). Learn more about [resource management](Resource-management-overview).
 
 **src/ios**, **src/android**, **src/desktop** 

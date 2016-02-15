@@ -6,7 +6,7 @@ Common resources are located in these folders :
 contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this folder wil not be load into memory at startup in contrary to files in resources folder.
 * **src/main/fonts**
 contains all font files.
-* **src/main/resources**
+* **src/main/res**
 contains all resources files that will be loaded into memory at startup with Starling ```AssetManager```, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
 
 You may add same directories from each platform/variant folder to add specific resources, for example :

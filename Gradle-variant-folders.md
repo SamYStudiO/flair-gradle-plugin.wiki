@@ -44,19 +44,19 @@ For example if you added an icons folder under *src/android_free_dog*, *src/free
 This is the case for all other resources, this means Flair will look through all variant folders.
 For example processing resources folders:
 
-* look in *src/main/resources* > process resources
-* look in *src/android/resources* > process resources overwriting if conflict name
-* look in *src/free/resources* > process resources overwriting if conflict name
-* look in *src/dog/resources* > process resources overwriting if conflict name
-* look in *src/debug/resources* > process resources overwriting if conflict name
-* look in *src/android_free/resources* > process resources overwriting if conflict name
-* look in *src/android_dog/resources* > process resources overwriting if conflict name
-* look in *src/android_free_dog/resources* > process resources overwriting if conflict name
-* look in *src/android_debug/resources* > process resources overwriting if conflict name
-* look in *src/android_free_dog_debug/resources* > process resources overwriting if conflict name
+* look in *src/main/res* > process resources
+* look in *src/android/res* > process resources overwriting if conflict name
+* look in *src/free/res* > process resources overwriting if conflict name
+* look in *src/dog/res* > process resources overwriting if conflict name
+* look in *src/debug/res* > process resources overwriting if conflict name
+* look in *src/android_free/res* > process resources overwriting if conflict name
+* look in *src/android_dog/res* > process resources overwriting if conflict name
+* look in *src/android_free_dog/res* > process resources overwriting if conflict name
+* look in *src/android_debug/res* > process resources overwriting if conflict name
+* look in *src/android_free_dog_debug/res* > process resources overwriting if conflict name
 
-Special case with files under resources/values, these files are not overwritten even if conflict names are detected. Indeed values xml files are actually merged into a unique file when processed.
-For example considering the following strings.xml file under *src/main/resources/values*:
+Special case with files under *res/values*, these files are not overwritten even if conflict names are detected. Indeed values xml files are actually merged into a unique file when processed.
+For example considering the following strings.xml file under *src/main/res/values*:
 ```
 <resources>
   <string name="hello">Hello...</string>
@@ -64,7 +64,7 @@ For example considering the following strings.xml file under *src/main/resources
   <string name="dog">dog</string>
 </resources>
 ```
-And adding a strings.xml under *src/android/resources/values*:
+And adding a strings.xml under *src/android/res/values*:
 ```
 <resources>
   <string name="world">...World Android!</string>

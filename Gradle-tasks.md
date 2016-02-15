@@ -137,7 +137,7 @@ Generate Fonts class under *src/main/generated* with font files under *src/{vari
 
 * **generateResourcesClass**
 
-Generate R class under *src/main/generated* with resources files under *src/{variant}/resources* folder. Learn more from [resource management](Resource-management-overview).
+Generate R class under *src/main/generated* with resources files under *src/{variant}/res* folder. Learn more from [resource management](Resource-management-overview).
 
 ===
 ###Documentation task
