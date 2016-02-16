@@ -156,10 +156,10 @@ Check [signing your application](Scaffold-application-signing) and [Adobe docume
 Properties to configure ADL emulator when using tasks from **launch** group.
 
 * **adlScreenSize**
-Adl emulator screen size
+Adl emulator screen size, default is 540x920:540x960.
 
 * **adlScreenDpi**
-Adl emulator screen dpi (undocumented from Adobe documentation)
+Adl emulator screen dpi (undocumented from Adobe documentation), default is 200 for iOS and 240 for Android.
 * **adlPubId**
 * **adlNoDebug**
 * **adlAtLogin**
