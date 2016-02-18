@@ -36,6 +36,11 @@ ___
 * [TexturePacker plugin](TexturePacker-plugin)
 * [IDEA plugin](IDEA-plugin)
 
+#####EXAMPLES
+* [Create a testflight build type for iOS](Examples-testflight)
+* [Use different Distriqt (native extensions provider) keys for debug and production releases](Examples-distriqt)
+* [Package some native extensions with Android only](Examples-android-ane)
+
 #####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
 * [Report issue](https://github.com/SamYStudiO/flair-gradle-plugin/issues)
