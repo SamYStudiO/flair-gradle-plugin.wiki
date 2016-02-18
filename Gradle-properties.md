@@ -24,6 +24,7 @@ flair {
   compileOption // add a compile argument
   compileOptions // add multiple compile arguments
 
+  packageFileName {projectName}_{productFlavors}_{buildType}_{version}
   packageTarget //default is platform dependent
   packageX86 false
   packageExcludeResources //default is platform dependent
@@ -99,6 +100,10 @@ Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e9
 ===
 ####Package properties
 Properties to configure packaging when using tasks from **package** group.
+
+* **packageFileName**
+This property is used to customize your packaged ipa, apk or exe file name.
+By default file name is {projectName}_{productFlavors}_{buildType}_{version}, for example helloworld_armv7_debug_1.0.0.
 
 * **packageExcludeResources**
 This property allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
