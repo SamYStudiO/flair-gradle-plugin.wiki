@@ -37,9 +37,9 @@ ___
 * [IDEA plugin](IDEA-plugin)
 
 #####EXAMPLES
-* [Create a testflight build type for iOS](Examples-testflight)
-* [Use different Distriqt (native extensions provider) keys for debug and production releases](Examples-distriqt)
-* [Package some native extensions with Android only](Examples-android-ane)
+* [Create a testflight build type for iOS](Example-testflight)
+* [Use different Distriqt (native extensions provider) keys for debug and production releases](Example-Distriqt)
+* [Package some native extensions with Android only](Example-Android-ane)
 
 #####SUPPORT
 * [Wiki](https://github.com/SamYStudiO/flair-gradle-plugin/wiki)
