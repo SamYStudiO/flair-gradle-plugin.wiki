@@ -3,7 +3,7 @@ Flair greatly improves resource management using an [Android like](http://develo
 Common resources are located in these folders :
 
 * **src/main/assets**
-contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this folder wil not be load into memory at startup in contrary to files in resources folder.
+contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this folder wil not be load into memory at startup in contrary to files in resources (res) folder.
 * **src/main/fonts**
 contains all font files.
 * **src/main/res**
@@ -11,7 +11,7 @@ contains all resources files that will be loaded into memory at startup with Sta
 
 You may add same directories from each platform/variant folder to add specific resources, for example :
 
-* src/ios/resources
+* src/ios/res
 * src/debug/fonts
 * src/android/assets
 * ...
@@ -121,7 +121,7 @@ From your terminal run:
 ```
 gradlew -t generateFontsClass generateResourcesClass
 ```
-This will add a watcher for fonts and resources folders so each time changes are detected these tasks will be executed automatically.
+This will add a watcher for fonts and resources (res) folders so each time changes are detected these tasks will be executed automatically.
 
 ___
 ######WARNING

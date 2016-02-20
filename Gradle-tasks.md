@@ -8,7 +8,7 @@ Tasks listed under other group should not be execute manually, these tasks are d
 
 * **processAppDescriptorXxx**
 
-Merge app descriptor xml from xxx platform/variant with your app Flair properties into your build folder. This task depends on processExtensionsXxx.
+Copy app descriptor xml from xxx platform/variant with your app Flair properties into your build folder. This task depends on processExtensionsXxx and processIconsXxx.
 
 * **processAsLibrariesXxx**
 
@@ -28,7 +28,7 @@ Merge air native extensions from xxx platform/variant into your build folder.
 
 * **processIconsXxx**
 
-Merge icons from xxx platform/variant into your build folder.
+Copy icons from xxx platform/variant into your build folder.
 
 * **processLibrariesXxx**
 
@@ -40,16 +40,16 @@ Merge resource folders from xxx platform/variant into your build folder. This ta
 
 * **processSplashsXxx**
 
-Merge splash screens from xxx platform/variant into your build folder.
+Copy splash screens from xxx platform/variant into your build folder.
 
 * **processSigningXxx**
 
-Merge signing from xxx platform/variant into your build folder.
+Copy signing from xxx platform/variant into your build folder.
 
 * **preparePackageXxx**
 
 Process and compile from xxx platform/variant into your build folder so everything is ready to package application.
-This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processIconsXxx, processSplashsXxx and processSigningXxx.
+This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processSplashsXxx and processSigningXxx.
 
 ===
 ###Build tasks
