@@ -7,6 +7,7 @@ This template is a great way to start working if you don't want to bother with s
 * Initialize native Stage (src/main/actionscript/{packageName}/AMain.as)
 * Initialize Starling (src/main/actionscript/{packageName}/AMain.as)
 * Initialize Gestouch (src/main/actionscript/{packageName}/AMain.as)
+* Initialize Feathers to use TextFieldTextRenderer by default insteadof BitmapTextRenderer (src/main/actionscript/{packageName}/AMain.as)
 * Stop/resume Starling on deactivate/activate (src/main/actionscript/{packageName}/AMain.as)
 * Manage splash screens (src/main/actionscript/{packageName}/AMain.as)
 * Manage device orientation (src/main/actionscript/{packageName}/AMain.as)
