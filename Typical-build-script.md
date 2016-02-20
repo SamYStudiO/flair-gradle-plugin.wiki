@@ -25,7 +25,7 @@ flair {
   appVersion "1.0.0"
   appFullScreen true
   appAspectRatio "any" //any, portrait or landscape
-  appAutoOrient true
+  appAutoOrients true
   appDepthAndStencil false // true if Starling masks are used
   appDefaultSupportedLanguage "en"
   

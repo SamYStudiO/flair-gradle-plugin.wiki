@@ -16,7 +16,7 @@ flair {
   appVersion "1.0.0"
   appFullScreen true
   appAspectRatio "any"
-  appAutoOrient true
+  appAutoOrients true
   appDepthAndStencil false
   appDefaultSupportedLanguage "en"
 
@@ -70,7 +70,7 @@ if true a variant directory is automatically added under *src* folder when you a
 ####App descriptor properties
 Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group or any task that depends on assembleXxx.
 
-* **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrient**, **appDepthAndStencil**
+* **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrients**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
 
 * **appIdSuffix**

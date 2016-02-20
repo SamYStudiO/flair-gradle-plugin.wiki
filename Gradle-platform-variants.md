@@ -5,7 +5,7 @@ flair {
   appId "com.hello.world"
   appFullScreen true
   appAspectRatio "any"
-  appAutoOrient true
+  appAutoOrients true
 	
   ios {
     appIdSuffix ".ios" // "com.hello.world.ios"
