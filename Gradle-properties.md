@@ -87,7 +87,7 @@ This is the default language to add in supportedLanguages node from your app des
 Properties to configure compilation when using compileXxx tasks from **build** group.
 
 * **compilerMainClass**
-Compilation main class, default is `{packageName}.MainIos` for IOS platform, `{packageName}.MainAndroid` for Android platform and `{packageName}.MainDesktop` for Desktop platform.
+Compilation main class, default is `{packageName}.MainIos` for IOS platform, `{packageName}.MainAndroid` for Android platform and `{packageName}.MainDesktop` for Desktop platform (for example com.hello.world.MainIos).
 
 * **compilerOption** , **compilerOptions**
 Additional options you may want to add to compiler, for example:
