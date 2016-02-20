@@ -10,9 +10,9 @@ flair {
 
   appId "{packageName}"
   appIdSuffix ""
-  appName project.name
+  appName {projectName}
   appNameSuffix ""
-  appFileName "{appName}{appNameSuffix}"
+  appFileName {projectName.replace( " " , "_" ).toLowerCase()}
   appVersion "1.0.0"
   appFullScreen true
   appAspectRatio "any"
@@ -20,14 +20,15 @@ flair {
   appDepthAndStencil false
   appDefaultSupportedLanguage "en"
 
-  compilerMainClass //default is platform dependent
+  compilerMainClass //default is platform dependent, see details below
   compilerOption // add a compile argument
   compilerOptions // add multiple compile arguments
 
-  packageFileName {projectName}_{productFlavors}_{buildType}_{version}
-  packageTarget //default is platform dependent
+  packageFileName {projectName.replace( " " , "_" ).toLowerCase()}_{productFlavors}_{buildType}_{version}
+  packageTarget //default is platform dependent, see details below
   packageX86 false
-  packageExcludeResources //default is platform dependent
+  packageExcludeResource // exclude a drawable folder resource, see details below
+  packageExcludeResources //exclude multiple drawable folder resources, see details below
   packageConnect null
   packageListen null //7936 if debug is true
   packageSampler false
@@ -39,12 +40,12 @@ flair {
   signingTsa null
   signingKeyPass null
   signingStoreType "pkcs12"
-  signingKeyStore //default is platform dependent
-  signingStorePass //default is platform dependent
-  signingProvisioningProfile //default is package target dependent
+  signingKeyStore //default is platform dependent, see details below
+  signingStorePass //default is platform dependent, see details below
+  signingProvisioningProfile //default is package target dependent, see details below
 
   adlScreenSize "540x920:540x960"
-  adlScreenDpi 240
+  adlScreenDpi //default is platform dependent, see details below
   adlPubId null
   adlNoDebug false
   adlAtLogin false
@@ -86,7 +87,7 @@ This is the default language to add in supportedLanguages node from your app des
 Properties to configure compilation when using compileXxx tasks from **build** group.
 
 * **compilerMainClass**
-Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform.
+Compilation main class, default is `{packageName}.MainIos` for IOS platform, `{packageName}.MainAndroid` for Android platform and `{packageName}.MainDesktop` for Desktop platform.
 
 * **compilerOption** , **compilerOptions**
 Additional options you may want to add to compiler, for example:
@@ -103,34 +104,31 @@ Properties to configure packaging when using tasks from **package** group.
 
 * **packageFileName**
 This property is used to customize your packaged ipa, apk or exe file name.
-By default file name is {projectName}\_{productFlavors}\_{buildType}\_{version}, for example helloworld\_armv7\_debug\_1.0.0.
+By default file name is `{projectName.replace( " " , "_" ).toLowerCase()}_{productFlavors}_{buildType}_{version}`, for example hello\_world\_armv7\_debug\_1.0.0.
 Do not add file extension here, extension will be added automatically.
 
 * **packageExcludeResource** , **packageExcludeResources**
 These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
-  * **Ios**
-  \[ "drawable\*-ldpi\*/\*\*" , "drawable\*-mdpi\*/\*\*" , "drawable\*-hdpi\*/\*\*" , "drawable\*-xxxhdpi\*/\*\*" \]
+  * **Ios** `[ "drawable*-ldpi*/**" , "drawable*-mdpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
   only xhdpi and xxhdpi (x2 et x3) are packaged. By default Flair exclude mdpi (x1) drawables, this mean 1st generation devices will use scaled drawables from xhdpi.
   
-  * **Android**
-  \[ "drawable\*-ldpi\*/\*\*" , "drawable\*-xxxhdpi\*/\*\*" \]
+  * **Android** `[ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
   include all but ldpi and xxxhdpi, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
   
-  * **Desktop**
-  \[ "drawable\*-ldpi\*/\*\*" , "drawable\*-hdpi\*/\*\*" , "drawable\*-xxhdpi\*/\*\*" , "drawable\*-xxxhdpi\*/\*\*" \]
+  * **Desktop** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
   exclude all but mdpi (standard screens) and xhdpi (for retina mac screens). 
 
 * **packageTarget**
 If you don't set package target default will be as following:
   * **Ios**
-  *ipa-debug* if debug is true else *ipa-test*
+  `ipa-debug` if debug is true else `ipa-test`
   * **Android**
-  *apk-debug* if debug is true else *apk-captive-runtime*
+  `apk-debug` if debug is true else `apk-captive-runtime`
   * **Desktop**
-  *native* as this is the only supported target for Desktop platform
+  `native` as this is the only supported target for Desktop platform
 
 * **packageX86**
 Set to true to use x86 architecture instead of armv7 (Android only).
@@ -162,10 +160,10 @@ Check [signing your application](Scaffold-application-signing) and [Adobe docume
 Properties to configure ADL emulator when using tasks from **launch** group.
 
 * **adlScreenSize**
-Adl emulator screen size, default is 540x920:540x960.
+Adl emulator screen size, default is `540x920:540x960`.
 
 * **adlScreenDpi**
-Adl emulator screen dpi (undocumented from Adobe documentation), default is 200 for iOS and 240 for Android.
+Adl emulator screen dpi (undocumented from Adobe documentation), default is `200` for iOS and `240` for Android.
 * **adlPubId**
 * **adlNoDebug**
 * **adlAtLogin**
