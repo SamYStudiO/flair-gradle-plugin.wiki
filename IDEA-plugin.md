@@ -13,8 +13,8 @@ This will automatically configure you workspace and add run/debug configurations
 ___
 ######WARNING
 When running run/debug configurations you may got a alert with missing app descriptor file, unfortunately idea can't run a run/debug configuration if this file is missing even though run/debug configuration is configured to create it with some dependencies ("before launch" tasks).
-So you may need to run build/assemble task manually if your build folder does not contain the process resources for variant you want to run. This will be needed each time you delete your build folder.
+So you may need to run build/assembleAll or build/assembleXxx task manually if your build folder does not contain the process resources for variant you want to run. This will be needed each time you delete your build folder.
 
-You may add a vote to [IntelliJ issue tracker](https://youtrack.jetbrains.com/issue/IDEA-151944) to fix this.
+You may add a vote from [IntelliJ issue tracker](https://youtrack.jetbrains.com/issue/IDEA-151944) to fix this.
 
 ___
