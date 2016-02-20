@@ -21,8 +21,8 @@ flair {
   appDefaultSupportedLanguage "en"
 
   compilerMainClass //default is platform dependent, see details below
-  compilerOption // add a compile argument
-  compilerOptions // add multiple compile arguments
+  compilerOption // add a compiler argument
+  compilerOptions // add multiple compiler arguments
 
   packageFileName {projectName.replace( " " , "_" ).toLowerCase()}_{productFlavors}_{buildType}_{version}
   packageTarget //default is platform dependent, see details below
