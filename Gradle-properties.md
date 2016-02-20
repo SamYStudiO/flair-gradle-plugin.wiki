@@ -20,9 +20,9 @@ flair {
   appDepthAndStencil false
   appDefaultSupportedLanguage "en"
 
-  compileMainClass //default is platform dependent
-  compileOption // add a compile argument
-  compileOptions // add multiple compile arguments
+  compilerMainClass //default is platform dependent
+  compilerOption // add a compile argument
+  compilerOptions // add multiple compile arguments
 
   packageFileName {projectName}_{productFlavors}_{buildType}_{version}
   packageTarget //default is platform dependent
@@ -82,17 +82,17 @@ Add a suffix to current app name this may be useful when using different variant
 This is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources by scanning values folders.
 
 ===
-####Compile properties
+####Compiler properties
 Properties to configure compilation when using compileXxx tasks from **build** group.
 
-* **compileMainClass**
+* **compilerMainClass**
 Compilation main class, default is "{packageName}.MainIos" for IOS platform, "{packageName}.MainAndroid" for Android platform and "{packageName}.MainDesktop" for Desktop platform.
 
-* **compileOption** , **compileOptions**
+* **compilerOption** , **compilerOptions**
 Additional options you may want to add to compiler, for example:
   ```
-  compileOption "-swf-version=30"
-  compileOptions "-swf-version=30" , "-define+=CONFIG::HELLO,world"
+  compilerOption "-swf-version=30"
+  compilerOptions "-swf-version=30" , "-define+=CONFIG::HELLO,world"
   ```
 
 Check [Adobe documentation](http://help.adobe.com/fr_FR/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7a92.html) for compiler options.
