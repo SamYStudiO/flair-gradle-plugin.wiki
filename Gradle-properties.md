@@ -106,8 +106,8 @@ This property is used to customize your packaged ipa, apk or exe file name.
 By default file name is {projectName}\_{productFlavors}\_{buildType}\_{version}, for example helloworld\_armv7\_debug\_1.0.0.
 Do not add file extension here, extension will be added automatically.
 
-* **packageExcludeResources**
-This property allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
+* **packageExcludeResource** , **packageExcludeResources**
+These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
   * **Ios**
   \[ "drawable\*-ldpi\*/\*\*" , "drawable\*-mdpi\*/\*\*" , "drawable\*-hdpi\*/\*\*" , "drawable\*-xxxhdpi\*/\*\*" \]
   
