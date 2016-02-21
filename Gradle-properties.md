@@ -116,7 +116,7 @@ These properties allow to configure each drawable buckets that will be packaged 
   
   * **Android** `[ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
-  include all but `ldpi` and `xxxhdpi`, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
+  include all but `ldpi` and `xxxhdpi`, google recommended not using `xxxhdpi` at the moment since larger devices are x3.5 and scaling up `xxhdpi` (x3) is fine. Exclude `ldpi` by default since not much devices using this bucket anymore and if needed it will be scaled down from `mdpi` bucket.
   
   * **Desktop** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
