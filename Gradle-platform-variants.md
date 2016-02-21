@@ -1,4 +1,4 @@
-When you are targeting multiple platforms, you may need to customize each platform with different properties, you can do this using platform container from your build.gradle file:
+When you are targeting multiple platforms, you may need to customize each platform with different properties, you can do this using platform container from your `build.gradle` file:
 ```
 flair {
 
@@ -22,7 +22,22 @@ flair {
   }
 }
 ```
-You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default Flair properties container, properties from platform containers overwrite ones from default Flair properties.
+You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default Flair properties container, properties from platform containers overwrite ones from default Flair properties expect with `compilerOption`/`compilerOptions`, `adlParameter`/`adlParameters` and `packageExcludeResource`/`packageExcludeResources`. Indeed these properties will be merged insteadof being overwritten, for example:
+```
+flair {
+
+  compilerOption "-swf-version=30"
+	
+  ios {
+    compilerOption "-omit-trace-statements=true"
+  }
+	
+  android {
+    
+  }
+}
+```
+In this example compiling iOS will use both `-swf-version=30` and `-omit-trace-statements=true`, compiling Android will use only  `-swf-version=30`. 
 You may used any [Flair properties](Gradle-properties) in platform container but ```moduleName```, ```packageName``` and ```autoGenerateVariantDirectories``` which are Flair global properties.
 
 In your code you may access which platform is executing using compilation constants:

@@ -1,5 +1,5 @@
 Here is a listing from all Flair gradle tasks. Note tasks may depend on each other and "incremental task" is on, this means tasks will be executed only if required.
-Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example build/ios, build/ios_debug, build/ios_release, etc... 
+Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example `build/ios`, `build/ios_debug`, `build/ios_release`, etc... 
 
 ###Other tasks
 ![other_tasks](images/other_tasks.png)
@@ -8,7 +8,7 @@ Tasks listed under other group should not be execute manually, these tasks are d
 
 * **processAppDescriptorXxx**
 
-Copy app descriptor xml from xxx platform/variant with your app Flair properties into your build folder. This task depends on processExtensionsXxx and processIconsXxx.
+Copy app descriptor xml from xxx platform/variant with your app Flair properties into your build folder. This task depends on `processExtensionsXxx` and `processIconsXxx`.
 
 * **processAsLibrariesXxx**
 
@@ -36,7 +36,7 @@ Merge swc libraries from xxx platform/variant into your build folder.
 
 * **processResourcesXxx**
 
-Merge resource folders from xxx platform/variant into your build folder. This task depends on publishAtlasesXxx if you have applied [TexturePacker plugin](TexturePacker-plugin).
+Merge resource folders from xxx platform/variant into your build folder. This task depends on `publishAtlasesXxx` if you have applied [TexturePacker plugin](TexturePacker-plugin).
 
 * **processSplashsXxx**
 
@@ -49,7 +49,7 @@ Copy signing from xxx platform/variant into your build folder.
 * **preparePackageXxx**
 
 Process and compile from xxx platform/variant into your build folder so everything is ready to package application.
-This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, processAssetsXxx, processSplashsXxx and processSigningXxx.
+This task depends on `compileXxx`, `processAppDescriptorXxx`, `processResourcesXxx`, `processAssetsXxx`, `processSplashsXxx` and `processSigningXxx`.
 
 ===
 ###Build tasks
@@ -57,21 +57,21 @@ This task depends on compileXxx, processAppDescriptorXxx, processResourcesXxx, p
 
 * **assembleAll**, **assembleAllXxx**
 
-Theses tasks are handler for assembleXxx tasks, this means it will execute multiple assembleXxx at once.
-For example assembleAll will assemble all variants, assembleAllDebug will assemble all debug version from all platforms, etc...
+Theses tasks are handler for `assembleXxx` tasks, this means it will execute multiple `assembleXxx` at once.
+For example `assembleAll` will assemble all variants, `assembleAllDebug` will assemble all debug version from all platforms, etc...
 
 * **assembleXxx**
 
-Merge all resources from the xxx platform/variant in your build folder. This tasks depends on all processXxx tasks.
+Merge all resources from the xxx platform/variant in your build folder. This tasks depends on all `processXxx` tasks.
 
 * **compileAll**, **compileAllXxx**
 
-Theses tasks are handler for compileXxx tasks, this means it will execute multiple compileXxx at once.
-For example compileAll will compile all variants, compileAllDebug will compile all debug version from all platforms, etc...
+Theses tasks are handler for `compileXxx` tasks, this means it will execute multiple `compileXxx` at once.
+For example `compileAll` will compile all variants, `compileAllDebug` will compile all debug version from all platforms, etc...
 
 * **compileXxx**
 
-Compile swf into the corresponding platform/variant folder in your build folder. This task depends on processClassesXxx, processAsLibrariesXxx, processLibrariesXxx and processExtensionsXxx.
+Compile swf into the corresponding platform/variant folder in your build folder. This task depends on `processClassesXxx`, `processAsLibrariesXxx`, `processLibrariesXxx` and `processExtensionsXxx`.
 
 * **clean**
 
@@ -83,12 +83,12 @@ Delete your build folder.
 
 * **packageAll**, **packageAllXxx**
 
-Theses tasks are handler for packageXxx tasks, this means it will execute multiple packageXxx at once.
-For example packageAll will package all variants, packageAllDebug will package all debug version from all platforms, etc...
+Theses tasks are handler for `packageXxx` tasks, this means it will execute multiple packageXxx at once.
+For example `packageAll` will package all variants, `packageAllDebug` will package all debug version from all platforms, etc...
 
 * **packageXxx**
 
-Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on preparePackageXxx.
+Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on `preparePackageXxx`.
 
 ===
 ###Install tasks
@@ -96,7 +96,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 
 * **installXxx**
 
-Install your packaged application from xxx platform/variant to the first connected device. This task depends on packageXxx.
+Install your packaged application from xxx platform/variant to the first connected device. This task depends on `packageXxx`.
 
 ===
 ###Uninstall tasks
@@ -112,19 +112,19 @@ Uninstall your xxx platform/variant from the first connected device.
 
 * **launchAdlXxx**
 
-Launch your xxx platform/variant using ADL emulator. This task depends on preparePackageXxx.
+Launch your xxx platform/variant using ADL emulator. This task depends on `preparePackageXxx`.
 If your are launching a debug version and want to debug it you need to run a remote debugger first.
 
 * **launchDeviceXxx**
 
-Launch your xxx platform/variant to the first connected device. This task depends on installXxx.
+Launch your xxx platform/variant to the first connected device. This task depends on `installXxx`.
 
 ___
 ######IntelliJ users
 To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
 ![remote_debugger](images/remote_debugger.png)
-Each time you want to debug your application using launchXxx task, run this remote debugger configuration (you need to run it first with launchAdlXxx though you may run it after with launchDeviceXxx).
-Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof launchAdlXxx task since you won't have to run this remote debugger.
+Each time you want to debug your application using `launchXxx` task, run this remote debugger configuration (you need to run it first with `launchAdlXxx` though you may run it afterward with `launchDeviceXxx`).
+Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug configurations for each platform/variant so you may consider using them insteadof `launchAdlXxx` task since you won't have to run this remote debugger.
 
 ___
 
@@ -142,11 +142,11 @@ List all connect devices from the xxx platform.
 
 * **generateFontsClass**
 
-Generate Fonts class under *src/main/generated* with font files under *src/{variant}/fonts* folder. Learn more from [resource management](Resource-management-overview).
+Generate Fonts class under `src/main/generated` with font files under `src/{variant}/fonts` folder. Learn more from [resource management](Resource-management-overview).
 
 * **generateResourcesClass**
 
-Generate R class under *src/main/generated* with resources files under *src/{variant}/res* folder. Learn more from [resource management](Resource-management-overview).
+Generate R class under `src/main/generated` with resources files under `src/{variant}/res` folder. Learn more from [resource management](Resource-management-overview).
 
 ===
 ###Documentation task

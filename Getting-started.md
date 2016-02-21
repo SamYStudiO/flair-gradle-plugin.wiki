@@ -40,7 +40,7 @@ flair {
   packageName "com.hello.world" // set your package root here
 }
 ```
-Your build.gradle file may looks like this:
+Your `build.gradle` file may looks like this:
 ```
 buildscript {
   repositories {
@@ -62,15 +62,15 @@ flair {
 ####Flair is now initialized
 *Refresh build script and project tree if needed*
 
-You should see a new folder (app) from your project tree with all files to get started with your project.
+You should see a new folder `app` from your project tree with all files to get started with your project.
 
 ___
 ######IntelliJ users
-If you added IDEA plugin and your app folder is not linked to a flash project (F symbol over your app folder ![flash_module](images/flash_module.png)), go to *File>New>Module from Existing Sources...>* and browse to your app folder, then select app.iml file.
+If you added IDEA plugin and your app folder is not linked to a flash project (F symbol over your app folder ![flash_module](images/flash_module.png)), go to `File>New>Module from Existing Sources...>` and browse to your `app` folder, then select `app.iml` file.
 
 ___
 
-Note you may change your root app folder name using following Flair property:
+Note you may change your root `app` folder name using following Flair property:
 ```
 flair {
   moduleName "app" // change your root folder here
@@ -80,4 +80,4 @@ flair {
 This need to be done **before Flair is initialized**, once Flair is initialized and you have start working on your project you should never change this property! If you want to change it now since you haven't start working on your project you may set this property as you wish and then delete your app folder. Once build script and project tree are refreshed you should see your new project root with the name you've chosen.
 
 ===
-From here you may learn more about [generated structure](Scaffold-overview) under app folder.
+From here you may learn more about [generated structure](Scaffold-overview) under `app` folder.

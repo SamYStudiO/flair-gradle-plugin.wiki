@@ -61,7 +61,7 @@ flair {
   }
 }
 ```
-This will create an additional *adhoc* variant for ios only.
+This will create an additional `adhoc` variant for ios only.
 
 In your code you may access which build type is executing using compilation constants:
 

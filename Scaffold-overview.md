@@ -22,13 +22,13 @@ contains your project classes.
 contains any files that will be packaged into application but you'll need to load manually at runtime. Any files in this folder wil not be load into memory at startup in contrary to files in resources (res) folder. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/atlases**
-contains texturePacker atlases. Note this folder is generated only if you have applied [TexturePacker plugin](TexturePacker-plugin) in your build.gradle file. This is the default atlases folder though you may add atlases anywhere you want in *src* folder since publishAtlases task will publish all atlases under *src* folder.
+contains texturePacker atlases. Note this folder is generated only if you have applied [TexturePacker plugin](TexturePacker-plugin) in your build.gradle file. This is the default atlases folder though you may add atlases anywhere you want in `src` folder since publishAtlases task will publish all atlases under `src` folder.
 
 * **src/main/fonts**
 contains all font files. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/generated**
-contains Fonts and R classes, these classes are auto generated from your src/{variant}/fonts and src/{variant}/res directories. Learn more about [resource management](Resource-management-overview).
+contains `Fonts` and `R` classes, these classes are auto generated from your `src/{variant}/fonts` and `src/{variant}/res` folders. Learn more about [resource management](Resource-management-overview).
 
 * **src/main/res**
 contains all resources files that will be loaded into memory at startup, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1). Learn more about [resource management](Resource-management-overview).
@@ -46,4 +46,4 @@ contains all platform specific files, this includes certificates, icons, splashs
   contains files to sign application. Learn more about [signing your application](Scaffold-application-signing).
   
 ===
-You may then learn more about [generated template](Scaffold-template) under *src/main/actionscript* folder so you don't have to start from scratch.
+You may then learn more about [generated template](Scaffold-template) under `src/main/actionscript` folder so you don't have to start from scratch.

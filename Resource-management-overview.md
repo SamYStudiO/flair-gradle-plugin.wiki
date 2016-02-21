@@ -7,7 +7,7 @@ contains any files that will be packaged into application but you'll need to loa
 * **src/main/fonts**
 contains all font files.
 * **src/main/res**
-contains all resources files that will be loaded into memory at startup with Starling ```AssetManager```, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
+contains all resources files that will be loaded into memory at startup with Starling `AssetManager`, this works pretty much the same as [Android](http://developer.android.com/guide/topics/resources/providing-resources.html#table1).
 
 You may add same directories from each platform/variant folder to add specific resources, for example :
 
@@ -18,7 +18,7 @@ You may add same directories from each platform/variant folder to add specific r
 
 ===
 ###ASSETS
-Files under assets folder are packaged into your app but need to be loaded manually using ```Loader```, ```URLLoader``` or ```FileStream``` classes. Folder structure is the same when packaged !
+Files under `assets` folder are packaged into your app but need to be loaded manually using `Loader`, `URLLoader` or `FileStream` classes. Folder structure is the same when packaged !
 ```as3
 // load image under assets folder
 var loader : Loader = new Loader();
@@ -33,27 +33,27 @@ loader.load( request );
 
 ===
 ###FONTS
-Adding fonts in this folder will auto generate *Fonts.as* under *src/main/generated* folder using generated/generateFontsClass task. This means once you add a font here you'll be able to access it through your code.
-For example adding Arial.ttf will generate :
+Adding fonts in this folder will auto generate `Fonts.as` under `src/main/generated` folder using `generated/generateFontsClass` task. This means once you add a font here you'll be able to access it through your code.
+For example adding `Arial.ttf` will generate :
 ```as3
 public static const ARIAL : String = "Arial";
 [Embed(source="/Arial.ttf",fontFamily="Arial",fontWeight="normal",fontStyle="normal",mimeType="application/x-font",embedAsCFF="false")]
 private static var ARIAL_CLASS : Class;
 ```
-You may then execute generated/generateFontsClass task and get back to your code :
+You may then execute `generated/generateFontsClass` task and get back to your code :
 ```as3
 var tf : TextFormat = new TextFormat( Fonts.ARIAL );
 ```
 
-You may set explicitly Bold, Italic, Cff in your font file name to configure it properly, for example adding ArialBold.ttf will generate :
+You may set explicitly `Bold`, `Italic`, `Cff` in your font file name to configure it properly, for example adding `ArialBold.ttf` will generate :
 ```as3
 public static const ARIAL : String = "Arial";
 [Embed(source="/ArialBold.ttf",fontFamily="Arial",fontWeight="bold",fontStyle="normal",mimeType="application/x-font",embedAsCFF="false")]
 private static var ARIAL_BOLD_CLASS : Class;
 ```
-Note fontweight is now bold.
+Note `fontweight` is now bold.
 
-Adding ArialBoldItalicCff :
+Adding `ArialBoldItalicCff.ttf` :
 ```as3
 public static const ARIAL : String = "Arial";
 [Embed(source="/ArialBoldItalicCff.ttf",fontFamily="Arial",fontWeight="bold",fontStyle="italic",mimeType="application/x-font",embedAsCFF="true")]
@@ -89,12 +89,12 @@ Qualifiers supported are:
 * smallestWidth (sw320dp , sw720dp, ...)
 * Screen pixel density (ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, nodpi, tvdpi)
 
-As when adding fonts once you add a resource file it will auto generate *src/main/generated/R.as* using generated/generateResourcesClass task so you get quick access to that resource.
-For example adding a image (image.png) in a drawable folder will generate in your *R.as* class:
+As when adding fonts once you add a resource file it will auto generate `src/main/generated/R.as` using `generated/generateResourcesClass` task so you get quick access to that resource.
+For example adding a image `image.png` in a drawable folder will generate in your `R.as` class:
 ```as3
 public const image : Texture = getDrawable( "image" );
 ```
-After executin generated/generateFontsClass task, in your code you may then do as following:
+After executing `generated/generateFontsClass` task, in your code you may then do as following:
 ```as3
 var image : Image = new Image( R.drawable.image );
 ```
@@ -116,12 +116,12 @@ Note accessing resource in Flair give you direct typed reference to that resourc
 
 ===
 ###AUTO GENERATE FONTS AND RESOURCES CLASSES
-If you don't want to run generateFontsClass and generateResourcesClass each time you add/edit files in your fonts and resources folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
+If you don't want to run `generateFontsClass` and `generateResourcesClass` each time you add/edit files in your `fonts` and `res` folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
 From your terminal run:
 ```
 gradlew -t generateFontsClass generateResourcesClass
 ```
-This will add a watcher for fonts and resources (res) folders so each time changes are detected these tasks will be executed automatically.
+This will add a watcher for `fonts` and `res` folders so each time changes are detected these tasks will be executed automatically.
 
 ___
 ######WARNING

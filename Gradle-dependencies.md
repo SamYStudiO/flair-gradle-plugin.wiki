@@ -1,6 +1,6 @@
 Though Flair structure should work as is you may want to set up different folders or add others, this can be achieved with gradle dependencies.
 You may customize sources, as libraries, swc libraries, ane libraries and folders to package into your ipa, apk or exe/dmg.
-Lets add custom folder for each one from your build.gradle:
+Lets add custom folder for each one from your `build.gradle`:
 ```
 dependencies {
   source files( "app/src/mySourcesFolder" )

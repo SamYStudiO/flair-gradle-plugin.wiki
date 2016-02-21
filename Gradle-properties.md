@@ -1,4 +1,4 @@
-####Flair properties overview with their default value: 
+####Flair properties overview with their default values: 
 ```
 flair {
   moduleName "app"
@@ -64,11 +64,11 @@ Name of the root directory containing all project files.
 Name of the root package containing actionscript files (for example com.hello.world).
 
 * **autoGenerateVariantDirectories**
-if true a variant directory is automatically added under *src* folder when you add a new variant.
+if true a variant directory is automatically added under `src` folder when you add a new variant.
 
 ===
 ####App descriptor properties
-Theses properties will be written in your app descriptor files when using assembleXxx tasks from **build** group or any task that depends on assembleXxx.
+Theses properties will be written in your app descriptor files when using `assembleXxx` tasks from **build** group or any task that depends on `assembleXxx`.
 
 * **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrients**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
@@ -84,7 +84,7 @@ This is the default language to add in supportedLanguages node from your app des
 
 ===
 ####Compiler properties
-Properties to configure compilation when using compileXxx tasks from **build** group.
+Properties to configure compilation when using `compileXxx` tasks from **build** group.
 
 * **compilerMainClass**
 Compilation main class, default is `{packageName}.MainIos` for IOS platform, `{packageName}.MainAndroid` for Android platform and `{packageName}.MainDesktop` for Desktop platform (for example com.hello.world.MainIos).

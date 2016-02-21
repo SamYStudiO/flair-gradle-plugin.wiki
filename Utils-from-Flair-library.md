@@ -2,7 +2,7 @@ In addition with [resource management](Resource-management-overview) Flair actio
 
 * flair.resources.CacheAssetManager class
 
-This class inherit from Starling AssetManager and add ability to cache files load externally so they will be loaded locally next time you request them.
+This class inherit from Starling `AssetManager` and add ability to cache files load externally so they will be loaded locally next time you request them.
 
 * flair.utils.device package
 
@@ -15,11 +15,11 @@ Contains global functions/variable to work with device dpi.
 
 * flair utils.math package
 
-Contains replacement for ```Math.round```, ```Math.ceil``` and ```Math.floor``` with better performance
+Contains replacement for `Math.round`, `Math.ceil` and `Math.floor` with better performance
 
 * flair.utils.OrientationManager class
 
-Class to listen for orientation changed (this works even if ```autoOrient``` has been set to false in your app descriptor)
+Class to listen for orientation changed (this works even if `autoOrients` has been set to false in your app descriptor)
 
 * flair.utils.stringify global function
 
