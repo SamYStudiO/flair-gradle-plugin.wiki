@@ -109,24 +109,25 @@ Do not add file extension here, extension will be added automatically.
 
 * **packageExcludeResource** , **packageExcludeResources**
 These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
-  * **Ios** `[ "drawable*-ldpi*/**" , "drawable*-mdpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ]`
+  * **Ios** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
-  only xhdpi and xxhdpi (x2 et x3) are packaged. By default Flair exclude mdpi (x1) drawables, this mean 1st generation devices will use scaled drawables from xhdpi.
+  `mdpi`, `xhdpi` and `xxhdpi` (x1, x2 and x3) are packaged. If you targeting handsets only you should exclude `mdpi` as well since no device from iOS 7 are using this bucket (iOS 7 is minimum requirement since AIR 20.0).
+  If you are targeting tablets only you should exclude `xxhdpi` as well since only iPhone 6+ use this bucket.
   
   * **Android** `[ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
-  include all but ldpi and xxxhdpi, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
+  include all but `ldpi` and `xxxhdpi`, google recommended not using xxxhdpi at the moment since larger devices are x3.5 and scaling up xxhdpi (x3) is fine. Exclude ldpi by default since not much devices using this bucket anymore and if need it will be scaled down from mdpi bucket.
   
   * **Desktop** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ]`
   
-  exclude all but mdpi (standard screens) and xhdpi (for retina mac screens). 
+  exclude all but `mdpi` (standard screens) and `xhdpi` (for retina mac screens). 
 
 * **packageTarget**
 If you don't set package target default will be as following:
   * **Ios**
-  `ipa-debug` if debug is true else `ipa-test`
+  `ipa-debug` if `debug` is true else `ipa-test`
   * **Android**
-  `apk-debug` if debug is true else `apk-captive-runtime`
+  `apk-debug` if `debug` is true else `apk-captive-runtime`
   * **Desktop**
   `native` as this is the only supported target for Desktop platform
 
