@@ -46,7 +46,7 @@ Then we'll add those keys from config file in your resources folder. Under `app/
 </resources>
 ```
 In your code you may then use that key with your Distriqt native extensions:
-```
+```as3
 Core.init( R.string.distriqt );
 FacebookAPI.init( R.string.distriqt );
 Message.init( R.string.distriqt );
