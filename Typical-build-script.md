@@ -27,7 +27,7 @@ flair {
   appAspectRatio "any" //any, portrait or landscape
   appAutoOrients true
   appDepthAndStencil false // true if Starling masks are used
-  appDefaultSupportedLanguage "en"
+  appDefaultSupportedLanguage "en" // valid languages are en, de, es, fr, it, ja, ko, pt, ru, cs, nl, pl, sv, tr, zh
   
   buildTypes {
     debug {
@@ -40,6 +40,13 @@ flair {
   
   // uncomment if you are targeting iOS
   /*ios {
+  
+    // uncomment if you're targeting handsets only
+    // packageExcludeDrawables "ldpi" , "mdpi" , "hdpi" , "xxxhdpi"
+    
+    // uncomment if you're targeting tablets only
+    // packageExcludeDrawables "ldpi" , "hdpi" , "xxhdpi" , "xxxhdpi"
+    
     buildTypes {
       release {
         packageTarget "ipa-app-store" // this is required since default is ipa-test when debug is false

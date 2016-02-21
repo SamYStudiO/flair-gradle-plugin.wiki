@@ -27,8 +27,8 @@ flair {
   packageFileName {projectName.replace( " " , "_" ).toLowerCase()}_{productFlavors}_{buildType}_{version}
   packageTarget //default is platform dependent, see details below
   packageX86 false
-  packageExcludeResource // exclude a drawable folder resource, see details below
-  packageExcludeResources //exclude multiple drawable folder resources, see details below
+  packageExcludeDrawable // exclude a drawable folder, see details below
+  packageExcludeDrawables //exclude multiple drawable folder, see details below
   packageConnect null
   packageListen null //7936 if debug is true
   packageSampler false
@@ -80,7 +80,7 @@ Add a suffix to current app id this may be useful when using different variants.
 Add a suffix to current app name this may be useful when using different variants.
 
 * **appDefaultSupportedLanguage**
-This is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources by scanning values folders.
+This is the default language to add in supportedLanguages node from your app descriptor xml, only set your default language since others languages will be automatically detected from your resources by scanning values folders. Valid languages are en, de, es, fr, it, ja, ko, pt, ru, cs, nl, pl, sv, tr, zh.
 
 ===
 ####Compiler properties
@@ -107,18 +107,18 @@ This property is used to customize your packaged ipa, apk or exe file name.
 By default file name is `{projectName.replace( " " , "_" ).toLowerCase()}_{productFlavors}_{buildType}_{version}`, for example hello\_world\_armv7\_debug\_1.0.0.
 Do not add file extension here, extension will be added automatically.
 
-* **packageExcludeResource** , **packageExcludeResources**
+* **packageExcludeDrawable** , **packageExcludeDrawables**
 These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
-  * **Ios** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxxhdpi*/**" ]`
+  * **Ios** `[ "ldpi" , "hdpi" , "xxxhdpi" ]`
   
   `mdpi`, `xhdpi` and `xxhdpi` (x1, x2 and x3) are packaged. If you targeting handsets only you should exclude `mdpi` as well since no device from iOS 7 are using this bucket (iOS 7 is minimum requirement since AIR 20.0).
   If you are targeting tablets only you should exclude `xxhdpi` as well since only iPhone 6+ use this bucket.
   
-  * **Android** `[ "drawable*-ldpi*/**" , "drawable*-xxxhdpi*/**" ]`
+  * **Android** `[ "ldpi" , "xxxhdpi" ]`
   
   include all but `ldpi` and `xxxhdpi`, google recommended not using `xxxhdpi` at the moment since larger devices are x3.5 and scaling up `xxhdpi` (x3) is fine. Exclude `ldpi` by default since not much devices using this bucket anymore and if needed it will be scaled down from `mdpi` bucket.
   
-  * **Desktop** `[ "drawable*-ldpi*/**" , "drawable*-hdpi*/**" , "drawable*-xxhdpi*/**" , "drawable*-xxxhdpi*/**" ]`
+  * **Desktop** `[ "ldpi" , "hdpi" , "xxhdpi" , "xxxhdpi" ]`
   
   exclude all but `mdpi` (standard screens) and `xhdpi` (for retina mac screens). 
 

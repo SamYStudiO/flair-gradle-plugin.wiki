@@ -22,7 +22,7 @@ flair {
   }
 }
 ```
-You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default Flair properties container, properties from platform containers overwrite ones from default Flair properties expect with `compilerOption`/`compilerOptions`, `adlParameter`/`adlParameters` and `packageExcludeResource`/`packageExcludeResources`. Indeed these properties will be merged insteadof being overwritten, for example:
+You 'll have access to these platform containers only if you have applied the corresponding platform plugin. If you set the same property on both a platform container and default Flair properties container, properties from platform containers overwrite ones from default Flair properties expect with `compilerOption`/`compilerOptions`, `adlParameter`/`adlParameters` and `packageExcludeDrawable`/`packageExcludeDrawables`. Indeed these properties will be merged insteadof being overwritten, for example:
 ```
 flair {
 
