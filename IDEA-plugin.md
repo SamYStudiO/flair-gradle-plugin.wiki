@@ -4,7 +4,7 @@ If you are using [IntelliJ IDEA](https://www.jetbrains.com/idea/) you should add
 apply plugin: "flair.idea"
 ...
 ```
-This will automatically configure you workspace and add run/debug configurations for each platform/variant you may use. Here is a listing of what IDEA plugin does for you :
+This will automatically configure you workspace and add run/debug configurations for each platform/variant you may use (You may need to refresh you `build.gradle` to make these changes applied). Here is a listing of what IDEA plugin does for you :
 
 * create and/or configure iml file.
 * create and/or configure .idea/modules.xml.
