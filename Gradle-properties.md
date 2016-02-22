@@ -108,7 +108,7 @@ By default file name is `{projectName.replace( " " , "_" ).toLowerCase()}_{produ
 Do not add file extension here, extension will be added automatically.
 
 * **packageExcludeDrawable** , **packageExcludeDrawables**
-These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including hdpi assets is useless since no iOS device is hdpi. Defaults are as following :
+These properties allow to configure each drawable buckets that will be packaged into your application. For example on iOS including `hdpi` assets is useless since no iOS device is `hdpi`. Defaults are as following :
   * **Ios** `[ "ldpi" , "hdpi" , "xxxhdpi" ]`
   
   `mdpi`, `xhdpi` and `xxhdpi` (x1, x2 and x3) are packaged. If you targeting handsets only you should exclude `mdpi` as well since no device from iOS 7 are using this bucket (iOS 7 is minimum requirement since AIR 20.0).
