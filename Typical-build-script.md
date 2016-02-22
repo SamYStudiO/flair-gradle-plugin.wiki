@@ -20,7 +20,7 @@ buildscript {
 flair {
   packageName "" // set your package name here (for example com.hello.world)
 	
-  appId "" // set your application id here, if empty packageName is used
+  appId null // set your application id here, if null packageName is used
   appName null // set your app name here or leave null if you want to use your project name
   appVersion "1.0.0"
   appFullScreen true
