@@ -11,3 +11,8 @@ This will automatically configure you workspace and add run/debug configurations
 
 * create and/or configure FDT project files.
 * add run/debug configurations.
+
+___
+######WARNING
+FDT doesn't support multiple SDKs within the same project, this means using run/debug configurations will always use default SDK from your `local.properties` file.
+___
