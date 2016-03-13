@@ -6,7 +6,8 @@ Flair is a [gradle](http://gradle.org/) plugin that helps you build **Adobe AIR 
 * Once you're set up you'll be able to compile/test a **template project**.
 * **Variant builds** (build type and product flavor as Android).
 * **[TexturePacker](https://www.codeandweb.com/texturepacker) plugin** to auto generate your atlases when compiling.
-* **[IntelliJ IDEA](https://www.jetbrains.com/idea/) plugin** to allow using standard run/debug configurations from IDEA.
+* **[IntelliJ IDEA](https://www.jetbrains.com/idea/) plugin** to configure project IDEA files and allow using standard run/debug configurations from IDEA.
+* **[FDT](http://fdt.powerflasher.com/) plugin** to configure project FDT files and allow using standard run/debug configurations from FDT.
 * And more ([**Flair logger**](https://github.com/SamYStudiO/flair-logger), **asdoc** generation , **R class** auto generated resource class as Android, ...).
 
 ___
@@ -36,6 +37,7 @@ ___
 #####ADDITIONAL PLUGINS
 * [TexturePacker plugin](TexturePacker-plugin)
 * [IDEA plugin](IDEA-plugin)
+* [FDT plugin](FDT-plugin)
 
 #####EXAMPLES
 * [Create a testflight build type for iOS](Example-testflight)

@@ -16,6 +16,7 @@ buildscript {
 //apply plugin: "flair.desktop" // uncomment to add Desktop support
 //apply plugin: "flair.texturepacker" // uncomment to add TexturePacker support
 //apply plugin: "flair.idea" // uncomment to add IDEA support
+//apply plugin: "flair.fdt" // uncomment to add FDT support
 
 flair {
   packageName "" // set your package name here (for example com.hello.world)
