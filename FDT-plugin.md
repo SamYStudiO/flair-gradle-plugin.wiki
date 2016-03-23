@@ -10,7 +10,7 @@ apply plugin: "flair.fdt"
 This will automatically configure you workspace and add run/debug configurations for each platform/variant you may use (You may need to refresh you `build.gradle` to make these changes applied). Here is a listing of what FDT plugin does for you :
 
 * create and/or configure FDT project files.
-* add run/debug configurations.
+* add run/debug configurations (compilation use FDT integrated compiler).
 
 ___
 ######WARNING

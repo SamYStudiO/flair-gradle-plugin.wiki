@@ -8,7 +8,7 @@ This will automatically configure you workspace and add run/debug configurations
 
 * create and/or configure iml file.
 * create and/or configure .idea/modules.xml.
-* add run/debug configurations.
+* add run/debug configurations (compilation use gradle task).
 
 ___
 ######WARNING
