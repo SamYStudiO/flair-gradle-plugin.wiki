@@ -15,8 +15,8 @@ buildscript {
 ####Apply plugin
 Then you may applied plugin depending on your needs:
 ```
-apply plugin: "flair.ios" // only if your project need to target ios devides
-apply plugin: "flair.android" // only if your project need to target android devides
+apply plugin: "flair.ios" // only if your project need to target ios devices
+apply plugin: "flair.android" // only if your project need to target android devices
 apply plugin: "flair.desktop" // only if your project need to target desktop
 apply plugin: "flair.texturepacker" // only if you want to use TexturePacker with your project
 apply plugin: "flair.idea" // only if you are using IntelliJ IDEA
