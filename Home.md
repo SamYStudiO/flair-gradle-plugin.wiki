@@ -10,6 +10,8 @@ Flair is a [gradle](http://gradle.org/) plugin that helps you build **Adobe AIR 
 * **[FDT](http://fdt.powerflasher.com/) plugin** to configure project FDT files and allow using standard run/debug configurations from FDT.
 * And more ([**Flair logger**](https://github.com/SamYStudiO/flair-logger), **asdoc** generation , **R class** auto generated resource class as Android, ...).
 
+##### REQUIREMENTS :
+* Gradle 2.5+
 ___
 #####INSTALLATION
 * [Getting Started](Getting-started)
