@@ -31,7 +31,7 @@ Note using **flair.all** adds all platform plugins, you still have to add [Textu
 
 ===
 ####Add your SDK
-Refresh your gradle script and your project tree to see **local.properties** file added to your project root, then edit it with a **valid AIR SDK path** (FLEX SDK is ok if you've merged a AIR SDK with it but only AIR SDK is required). Note if you are using a cvs you should exclude local.properties file since it contains information from your environment.
+Refresh your gradle script from gradle panel and synchronize your project tree to see **local.properties** file added to your project root, then edit it with a **valid AIR SDK path** (FLEX SDK is ok if you've merged a AIR SDK with it but only AIR SDK is required). Note if you are using a cvs you should exclude local.properties file since it contains information from your environment.
 
 ===
 ####Set your package root name
