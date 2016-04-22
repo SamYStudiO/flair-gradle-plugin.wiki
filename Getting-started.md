@@ -13,7 +13,7 @@ buildscript {
 ```
 ===
 ####Apply plugin
-Then you may applied plugin depending on your needs:
+Then you may apply plugin depending on your needs:
 ```
 apply plugin: "flair.ios" // only if your project need to target ios devices
 apply plugin: "flair.android" // only if your project need to target android devices
