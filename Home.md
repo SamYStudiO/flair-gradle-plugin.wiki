@@ -16,6 +16,7 @@ Flair is a [gradle](http://gradle.org/) plugin that helps you build **Adobe AIR 
 * Feathers 3.+
 * Tested on IntelliJ 15+
 * Tested on FDT 1.16.91+
+
 ___
 #####INSTALLATION
 * [Getting Started](Getting-started)
