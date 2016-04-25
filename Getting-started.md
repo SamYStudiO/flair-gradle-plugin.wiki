@@ -1,5 +1,5 @@
 ####Link plugin
-First things first, you need to **create a new gradle project**, once project is created you have to edit your **build.gradle** file to apply Flair plugin. Plugin can be donwloaded from **jcenter** or **maven** repositories:
+First things first, you need to **create a new gradle project**, when prompt for `GroupId` and `ArifactId` fill with whatever. Once project is created you have to edit your **build.gradle** file to apply Flair plugin. Plugin can be donwloaded from **jcenter** or **maven** repositories, replace all file content with these lines:
 ```
 buildscript {
   repositories {
@@ -22,6 +22,12 @@ apply plugin: "flair.texturepacker" // only if you want to use TexturePacker wit
 apply plugin: "flair.idea" // only if you are using IntelliJ IDEA
 apply plugin: "flair.fdt" // only if you are using FDT
 ```
+___
+######WARNING
+To use TexturePacker plugin make sure you have command line tool installed, see [TexturePacker](TexturePacker-plugin) page for more details.
+
+___
+
 You may as well use these **shortcuts**:
 ```
 apply plugin: "flair.mobile" // ios + android
