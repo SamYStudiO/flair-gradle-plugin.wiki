@@ -1,7 +1,7 @@
 Flair is a [gradle](http://gradle.org/) plugin that helps you build **Adobe AIR projects** (ios, android and desktop). Flair comes up with all tasks you may already use with Ant (compile, install, launch, etc...) but also with all files you need to start working on your projects. Last but not least Flair greatly **improves resource management** using an [Android like](http://developer.android.com/guide/topics/resources/providing-resources.html) approach.
 
 #####FEATURES :
-* Comes up with latest stable version of **[Starling](https://github.com/Gamua/Starling-Framework)** and **[Feathers](https://github.com/BowlerHatLLC/feathers)** (as actionscript libraries).
+* Comes up with latest stable version of **[Starling](https://github.com/Gamua/Starling-Framework)** and **[Feathers](https://github.com/BowlerHatLLC/feathers)** (as actionscript libraries), you may obviously update them if you need to or even switch to SWC files.
 * Almost transparent Flair actionscript library to **manage your resources**.
 * Once you're set up you'll be able to compile/test a **template project**.
 * **Variant builds** (build type and product flavor as Android).
@@ -12,6 +12,10 @@ Flair is a [gradle](http://gradle.org/) plugin that helps you build **Adobe AIR 
 
 ##### REQUIREMENTS :
 * Gradle 2.5+
+* Starling 2.+
+* Feathers 3.+
+* Tested on IntelliJ 15+
+* Tested on FDT 1.16.91+
 ___
 #####INSTALLATION
 * [Getting Started](Getting-started)
