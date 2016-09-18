@@ -7,7 +7,7 @@ buildscript {
   }
 
   dependencies {
-    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.2"
+    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.3"
   }
 }
 
