@@ -7,7 +7,7 @@ buildscript {
   }
 
   dependencies {
-    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.3"
+    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.8.0"
   }
 }
 
@@ -23,7 +23,8 @@ flair {
 	
   appId null // set your application id here, if null packageName is used
   appName null // set your app name here or leave null if you want to use your project name
-  appVersion "1.0.0"
+  appVersionLabel "1.0.0"
+  appVersionNumber "1"
   appFullScreen true
   appAspectRatio "any" //any, portrait or landscape
   appAutoOrients true

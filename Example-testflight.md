@@ -23,7 +23,7 @@ flair {
 
   ios {
 
-    appVersion "1.0.0"
+    appVersionLabel "1.0.0"
 	
     buildTypes {
       testflight {
@@ -37,7 +37,7 @@ flair {
   }
 
   android {
-    appVersion "1.0.0"
+    appVersionLabel "1.0.0"
   }
 }
 ```

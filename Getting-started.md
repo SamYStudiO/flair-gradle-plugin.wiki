@@ -7,7 +7,7 @@ buildscript {
     //or "mavenCentral()" as you wish
   }
   dependencies {
-    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.3"
+    classpath "com.github.samystudio.flair:flair-gradle-plugin:0.8.0"
   }
 }
 ```
@@ -55,7 +55,7 @@ buildscript {
   }
 
   dependencies {
-   classpath "com.github.samystudio.flair:flair-gradle-plugin:0.7.3"
+   classpath "com.github.samystudio.flair:flair-gradle-plugin:0.8.0"
   }
 }
 

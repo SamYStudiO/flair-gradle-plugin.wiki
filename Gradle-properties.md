@@ -3,7 +3,7 @@
 flair {
   moduleName "app"
   packageName null
-  autoGenerateVariantDirectories true
+  autoGenerateVariantDirectories false
 
   debug false
   generateAtfTexturesFromDrawables false
@@ -13,7 +13,8 @@ flair {
   appName {projectName}
   appNameSuffix ""
   appFileName {projectName.replace( " " , "_" ).toLowerCase()}
-  appVersion "1.0.0"
+  appVersionLabel "1.0.0"
+  appVersionNumber "1"
   appFullScreen true
   appAspectRatio "any"
   appAutoOrients true
@@ -70,7 +71,7 @@ if true a variant directory is automatically added under `src` folder when you a
 ####App descriptor properties
 Theses properties will be written in your app descriptor files when using `assembleXxx` tasks from **build** group or any task that depends on `assembleXxx`.
 
-* **appId**, **appName**, **appFileName**, **appVersion**, **appFullScreen**, **appAspectRatio**, **appAutoOrients**, **appDepthAndStencil**
+* **appId**, **appName**, **appFileName**, **appVersionLabel**, **appVersionNumber**, **appFullScreen**, **appAspectRatio**, **appAutoOrients**, **appDepthAndStencil**
 These properties will be written in their equivalent from app descriptor.
 
 * **appIdSuffix**
