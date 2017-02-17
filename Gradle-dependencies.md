@@ -5,8 +5,10 @@ Lets add custom folder for each one from your `build.gradle`:
 dependencies {
   source files( "app/src/mySourcesFolder" )
   asLibrary files( "app/myAsLibraryFolder" )
+  library files( "app/src/mySWCFolder" )
   library files( "app/src/mySWCFolder/mySWCFile.swc" , "app/src/mySWCFolder/myOtherSWCFile.swc" )
   library fileTree( dir: "app/src/mySWCFolder", include: "*.swc" )
+  nativeLibrary files( "app/src/myANEFolder" )
   nativeLibrary files( "app/src/myANEFolder/myANEFile.ane" , "app/src/myANEFolder/myOtherANEFile.ane" )
   nativeLibrary fileTree( dir: "app/src/myANEFolder", include: "*.ane" )
   pack files( "app/src/myFolderToPackage" , ".../myFileToPackage" )
