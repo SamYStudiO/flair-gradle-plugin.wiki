@@ -6,11 +6,12 @@ Here is a the structure you should get after Flair plugin is initialized.
 contains all AIR native extensions, Flair comes out with [flair.PhysicalDensity.ane](https://github.com/SamYStudiO/flair-physical-density-ane).
 
 **libs_as**
-contains all non compiled (as files) external libraries, Flair comes out with [Starling](https://github.com/Gamua/Starling-Framework), [Feathers](https://github.com/BowlerHatLLC/feathers), [as3-signals](https://github.com/robertpenner/as3-signals), [gestouch](https://github.com/fljot/Gestouch) and [Flair](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-actionscript-libary) libraries.
-These libraries are latest stable releases if you want to use different releases or most recent (beta) versions you may consider replacing them.
+contains all non compiled (as files) external libraries, Flair comes out with [as3-signals](https://github.com/robertpenner/as3-signals), [gestouch](https://github.com/fljot/Gestouch) and [Flair](https://github.com/SamYStudiO/flair-gradle-plugin/wiki/Flair-actionscript-libary) libraries.
+These libraries are latest stable releases if you want to use different releases or most recent versions you may consider replacing them.
 
 **libs_swc**
-contains all compiled libraries, Flair comes out with [flair-Logger.swc](https://github.com/SamYStudiO/flair-logger).
+contains all compiled libraries, Flair comes out with [Starling](https://github.com/Gamua/Starling-Framework), [Feathers](https://github.com/BowlerHatLLC/feathers) and [flair-Logger.swc](https://github.com/SamYStudiO/flair-logger) libraries.
+These libraries are latest stable releases if you want to use different releases or most recent versions you may consider replacing them.
 
 **src/main**
 contains all common files from all targeted platforms (ios/android/desktop).
