@@ -1,7 +1,7 @@
 Here is a listing from all Flair gradle tasks. Note tasks may depend on each other and "incremental task" is on, this means tasks will be executed only if required.
 Most tasks are platform/variant dependent, when they need to write into your build folder a sub folder is created for each platform/variant, for example `build/ios`, `build/ios_debug`, `build/ios_release`, etc... 
 
-###Other tasks
+### Other tasks
 ![other_tasks](images/other_tasks.png)
 
 Tasks listed under other group should not be execute manually, these tasks are dependencies from other tasks.
@@ -52,7 +52,7 @@ Process and compile from xxx platform/variant into your build folder so everythi
 This task depends on `compileXxx`, `processAppDescriptorXxx`, `processResourcesXxx`, `processAssetsXxx`, `processSplashsXxx` and `processSigningXxx`.
 
 ===
-###Build tasks
+### Build tasks
 ![build_tasks](images/build_tasks.png)
 
 * **assembleAll**, **assembleAllXxx**
@@ -78,7 +78,7 @@ Compile swf into the corresponding platform/variant folder in your build folder.
 Delete your build folder.
 
 ===
-###Package tasks
+### Package tasks
 ![package_tasks](images/package_tasks.png)
 
 * **packageAll**, **packageAllXxx**
@@ -91,7 +91,7 @@ For example `packageAll` will package all variants, `packageAllDebug` will packa
 Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on `preparePackageXxx`.
 
 ===
-###Install tasks
+### Install tasks
 ![install_tasks](images/install_tasks.png)
 
 * **installXxx**
@@ -99,7 +99,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 Install your packaged application from xxx platform/variant to the first connected device. This task depends on `packageXxx`.
 
 ===
-###Uninstall tasks
+### Uninstall tasks
 ![uninstall_tasks](images/uninstall_tasks.png)
 
 * **uninstallXxx**
@@ -107,7 +107,7 @@ Install your packaged application from xxx platform/variant to the first connect
 Uninstall your xxx platform/variant from the first connected device.
 
 ===
-###Launch tasks
+### Launch tasks
 ![launch_tasks](images/launch_tasks.png)
 
 * **launchAdlXxx**
@@ -120,7 +120,7 @@ If your are launching a debug version and want to debug it you need to run a rem
 Launch your xxx platform/variant to the first connected device. This task depends on `installXxx`.
 
 ___
-######IntelliJ users
+###### IntelliJ users
 To run a remote debugger from IntelliJ, edit your run/debug configurations and add a remote debugger as the image below.
 ![remote_debugger](images/remote_debugger.png)
 Each time you want to debug your application using `launchXxx` task, run this remote debugger configuration (you need to run it first with `launchAdlXxx` though you may run it afterward with `launchDeviceXxx`).
@@ -129,7 +129,7 @@ Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug config
 ___
 
 ===
-###Devices tasks
+### Devices tasks
 ![devices_tasks](images/devices_tasks.png)
 
 * **listDevicesXxx**
@@ -137,7 +137,7 @@ ___
 List all connect devices from the xxx platform.
 
 ===
-###Generated tasks
+### Generated tasks
 ![generated_tasks](images/generated_tasks.png)
 
 * **generateFontsClass**
@@ -149,7 +149,7 @@ Generate Fonts class under `src/main/generated` with font files under `src/{vari
 Generate R class under `src/main/generated` with resources files under `src/{variant}/res` folder. Learn more from [resource management](Resource-management-overview).
 
 ===
-###Documentation task
+### Documentation task
 ![documentation_tasks](images/documentation_tasks.png)
 
 * **asdoc**
@@ -157,7 +157,7 @@ Generate R class under `src/main/generated` with resources files under `src/{var
 Generate asdoc from your sources class into asdoc folder in your build folder.
 
 ===
-###Texturepacker tasks
+### Texturepacker tasks
 ![texturepacker_tasks](images/texturepacker_tasks.png)
 
 These tasks are available only if you have applied [TexturePacker plugin](IDEA-plugin).

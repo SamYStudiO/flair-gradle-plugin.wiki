@@ -1,7 +1,7 @@
 To sign your application you may use standard [Flair signing properties](Gradle-properties#signing-properties), but Flair add an easier way to sign your application with `.p12` files.
 
 ===
-####Android and Desktop
+#### Android and Desktop
 From platform folders (`src/android`, `src/desktop`), you'll find a `signing` folder with files you need. These folders contain self-signed certificates which are **valid for production**.
 They are created when [structure is generated](Scaffold-overview), you'll find password from the generated `password.txt` file along with certificate file.
 
@@ -29,13 +29,13 @@ You may check [Adobe documentation](http://help.adobe.com/fr_FR/air/build/WS901d
 This task will be displayed under `signing` group in your gradle task listing, execute it to generate your own certificate.
 
 ___
-######WARNING
+###### WARNING
 Don't forget to set your password in `password.txt` file since Flair read that file to sign application.
 
 ___
 
 ===
-####IOS
+#### IOS
 With iOS Flair can obviously not auto generate certificates, you'll find though dummy files under `signing` folder you'll need to replace.
 In addition you'll get 3 sub folders under signing folder:
 
@@ -52,7 +52,7 @@ These are used depending on your package target:
 ===
 
 ___
-######WARNING
+###### WARNING
 If you choose to set you signing using [Flair signing properties](Gradle-properties#signing-properties), files under src/{platform}/signing will be ignored.
 
 ___

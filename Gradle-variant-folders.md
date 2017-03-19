@@ -31,7 +31,7 @@ Notice how build types are the most priority then product flavors and finally pl
 There is 2 cases to find resources, first to find the right one and second to process all and overwrite resources that have already been processed.
 
 ===
-####FIND THE RIGHT RESOURCE
+#### FIND THE RIGHT RESOURCE
 This is the case with **icons**, **splashs**, **signing** folders and **app descriptor xml**. This means Flair will look up folders and once file or folder is found Flair will stop looking.
 For example if you added an `icons` folder under `src/android_free_dog`, `src/free`, `src/android`, Flair do as following:
 
@@ -40,7 +40,7 @@ For example if you added an `icons` folder under `src/android_free_dog`, `src/fr
 * look in `src/android_free_dog/icons` > found the right icons, process it and stop looking (`src/free` and `src/android` are ignored)
 
 ===
-####PROCESS ALL RESOURCES
+#### PROCESS ALL RESOURCES
 This is the case for all other resources, this means Flair will look through all variant folders.
 For example processing resources folders:
 

@@ -17,7 +17,7 @@ You may add same directories from each platform/variant folder to add specific r
 * ...
 
 ===
-###ASSETS
+### ASSETS
 Files under `assets` folder are packaged into your app but need to be loaded manually using `Loader`, `URLLoader` or `FileStream` classes. Folder structure is the same when packaged !
 ```as3
 // load image under assets folder
@@ -32,7 +32,7 @@ loader.load( request );
 ```
 
 ===
-###FONTS
+### FONTS
 Adding fonts in this folder will auto generate `Fonts.as` under `src/main/generated` folder using `generated/generateFontsClass` task. This means once you add a font here you'll be able to access it through your code.
 For example adding `Arial.ttf` will generate :
 ```as3
@@ -69,7 +69,7 @@ For better generation always use CamelCase with your font name :
 * verdanabold >avoid this
 
 ===
-###RESOURCES
+### RESOURCES
 Reading [Providing Resources](http://developer.android.com/guide/topics/resources/providing-resources.html) from Android documentation is a great start to understand how Flair works.
 Flair works pretty much the same but with some restrictions. Resource folders supported are:
 
@@ -115,7 +115,7 @@ var string : String = R.string.string_id;  // (string value from a xml inside va
 Note accessing resource in Flair give you direct typed reference to that resource, this is different from Android that gives you an id as reference. 
 
 ===
-###AUTO GENERATE FONTS AND RESOURCES CLASSES
+### AUTO GENERATE FONTS AND RESOURCES CLASSES
 If you don't want to run `generateFontsClass` and `generateResourcesClass` each time you add/edit files in your `fonts` and `res` folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
 From your terminal run:
 ```
@@ -124,7 +124,7 @@ gradlew -t generateFontsClass generateResourcesClass
 This will add a watcher for `fonts` and `res` folders so each time changes are detected these tasks will be executed automatically.
 
 ___
-######WARNING
+###### WARNING
 If you add a [product flavor](Gradle-product-flavor-variants) or a [build type](Gradle-build-type-variants) after running continuous build, you'll need to stop it and restart it so these new variant folders are under watch as well.
 
 ___

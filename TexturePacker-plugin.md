@@ -5,7 +5,7 @@ apply plugin: "flair.texturepacker"
 ...
 ```
 ___
-######WARNING
+###### WARNING
 In order to work [command line tool](https://www.codeandweb.com/texturepacker/documentation#install-command-line) from TexturePacker need to be installed
 
 ___

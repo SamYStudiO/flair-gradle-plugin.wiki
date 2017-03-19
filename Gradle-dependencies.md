@@ -25,7 +25,7 @@ dependencies {
 }
 ```
 ___
-######WARNING
+###### WARNING
 Adding variant dependencies must be done after flair declaration, this will work:
 ```
 flair {
