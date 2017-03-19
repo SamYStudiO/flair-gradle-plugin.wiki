@@ -16,7 +16,7 @@ You may add same directories from each platform/variant folder to add specific r
 * src/android/assets
 * ...
 
-===
+---
 ### ASSETS
 Files under `assets` folder are packaged into your app but need to be loaded manually using `Loader`, `URLLoader` or `FileStream` classes. Folder structure is the same when packaged !
 ```as3
@@ -31,7 +31,7 @@ var request : URLRequest = new URLRequest( "assets/subfolder/image.png" );
 loader.load( request );
 ```
 
-===
+---
 ### FONTS
 Adding fonts in this folder will auto generate `Fonts.as` under `src/main/generated` folder using `generated/generateFontsClass` task. This means once you add a font here you'll be able to access it through your code.
 For example adding `Arial.ttf` will generate :
@@ -68,7 +68,7 @@ For better generation always use CamelCase with your font name :
 * arialitaliccff > avoid this
 * verdanabold >avoid this
 
-===
+---
 ### RESOURCES
 Reading [Providing Resources](http://developer.android.com/guide/topics/resources/providing-resources.html) from Android documentation is a great start to understand how Flair works.
 Flair works pretty much the same but with some restrictions. Resource folders supported are:
@@ -114,7 +114,7 @@ var string : String = R.string.string_id;  // (string value from a xml inside va
 
 Note accessing resource in Flair give you direct typed reference to that resource, this is different from Android that gives you an id as reference. 
 
-===
+---
 ### AUTO GENERATE FONTS AND RESOURCES CLASSES
 If you don't want to run `generateFontsClass` and `generateResourcesClass` each time you add/edit files in your `fonts` and `res` folders you may use gradle [continuous build](https://docs.gradle.org/current/userguide/continuous_build.html).
 From your terminal run:

@@ -45,5 +45,5 @@ contains all platform specific files, this includes certificates, icons, splashs
   * **src/{platform}/signing**
   contains files to sign application. Learn more about [signing your application](Scaffold-application-signing).
   
-===
+---
 You may then learn more about [generated template](Scaffold-template) under `src/main/actionscript` folder so you don't have to start from scratch.

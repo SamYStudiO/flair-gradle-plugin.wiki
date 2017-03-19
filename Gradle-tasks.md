@@ -51,7 +51,7 @@ Copy signing from xxx platform/variant into your build folder.
 Process and compile from xxx platform/variant into your build folder so everything is ready to package application.
 This task depends on `compileXxx`, `processAppDescriptorXxx`, `processResourcesXxx`, `processAssetsXxx`, `processSplashsXxx` and `processSigningXxx`.
 
-===
+---
 ### Build tasks
 ![build_tasks](images/build_tasks.png)
 
@@ -77,7 +77,7 @@ Compile swf into the corresponding platform/variant folder in your build folder.
 
 Delete your build folder.
 
-===
+---
 ### Package tasks
 ![package_tasks](images/package_tasks.png)
 
@@ -90,7 +90,7 @@ For example `packageAll` will package all variants, `packageAllDebug` will packa
 
 Package your project into an ipa, apk or native (exe, dmg) application from the xxx platform/variant. This task depends on `preparePackageXxx`.
 
-===
+---
 ### Install tasks
 ![install_tasks](images/install_tasks.png)
 
@@ -98,7 +98,7 @@ Package your project into an ipa, apk or native (exe, dmg) application from the 
 
 Install your packaged application from xxx platform/variant to the first connected device. This task depends on `packageXxx`.
 
-===
+---
 ### Uninstall tasks
 ![uninstall_tasks](images/uninstall_tasks.png)
 
@@ -106,7 +106,7 @@ Install your packaged application from xxx platform/variant to the first connect
 
 Uninstall your xxx platform/variant from the first connected device.
 
-===
+---
 ### Launch tasks
 ![launch_tasks](images/launch_tasks.png)
 
@@ -128,7 +128,7 @@ Note using [IDEA plugin](IDEA-plugin) will automatically create run/debug config
 
 ___
 
-===
+---
 ### Devices tasks
 ![devices_tasks](images/devices_tasks.png)
 
@@ -136,7 +136,7 @@ ___
 
 List all connect devices from the xxx platform.
 
-===
+---
 ### Generated tasks
 ![generated_tasks](images/generated_tasks.png)
 
@@ -148,7 +148,7 @@ Generate Fonts class under `src/main/generated` with font files under `src/{vari
 
 Generate R class under `src/main/generated` with resources files under `src/{variant}/res` folder. Learn more from [resource management](Resource-management-overview).
 
-===
+---
 ### Documentation task
 ![documentation_tasks](images/documentation_tasks.png)
 
@@ -156,7 +156,7 @@ Generate R class under `src/main/generated` with resources files under `src/{var
 
 Generate asdoc from your sources class into asdoc folder in your build folder.
 
-===
+---
 ### Texturepacker tasks
 ![texturepacker_tasks](images/texturepacker_tasks.png)
 
